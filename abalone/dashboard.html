@@ -1,0 +1,759 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>explainerdashboard</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.10.2/dist/umd/popper.min.js" integrity="sha384-7+zCNj/IqJ95wo16oMtfsKbZ9ccEh31eOz1HGyDuCQ6wgnyJNSYdrPa03rtR1zdB" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.min.js" integrity="sha384-QJHtvGhmr9XOIpI6YVutG+2QOK9T+ZnN4kzFN1RtK3zEFEIsxhlmWl5/YESvpZ13" crossorigin="anonymous"></script>
+</head>
+<body>
+
+<div class="container">
+<div><H1>Model Explainer</H1></div><ul class="nav nav-tabs" id="myTab" role="tablist">
+<li class="nav-item" role="presentation">
+    <button class="nav-link active" id="myTab0-tab"
+    data-bs-toggle="tab" type="button" data-bs-target="#myTab0" role="tab"
+    aria-selected="true" aria-controls="myTab0">Feature Importances</button>
+</li>
+
+<li class="nav-item" role="presentation">
+    <button class="nav-link" id="myTab1-tab"
+    data-bs-toggle="tab" type="button" data-bs-target="#myTab1" role="tab"
+    aria-selected="false" aria-controls="myTab1">Regression Stats</button>
+</li>
+
+<li class="nav-item" role="presentation">
+    <button class="nav-link" id="myTab2-tab"
+    data-bs-toggle="tab" type="button" data-bs-target="#myTab2" role="tab"
+    aria-selected="false" aria-controls="myTab2">Individual Predictions</button>
+</li>
+
+<li class="nav-item" role="presentation">
+    <button class="nav-link" id="myTab3-tab"
+    data-bs-toggle="tab" type="button" data-bs-target="#myTab3" role="tab"
+    aria-selected="false" aria-controls="myTab3">What if...</button>
+</li>
+
+<li class="nav-item" role="presentation">
+    <button class="nav-link" id="myTab4-tab"
+    data-bs-toggle="tab" type="button" data-bs-target="#myTab4" role="tab"
+    aria-selected="false" aria-controls="myTab4">Feature Dependence</button>
+</li>
+
+</ul>
+
+<div class="tab-content" id="myTabContent">
+
+
+<div class="tab-pane active" id="myTab0"
+     role="tabpanel" aria-labelledby="myTab0-tab"> <div></div>
+<div>
+    <div>
+    
+<div class="row" style="margin-top: 20px;">
+    
+<div class="col">
+
+<div class="row row-cols-1 g-4" style="margin-top: 20px;">
+    
+<div class="col">
+
+<div class="card h-100" >
+  <div class="card-header"><h3 class="card-title">Feature Importances</h3></div>
+  <div class="card-body">
+    <div class="w-100">
+    
+<div class="row" style="margin-top: 20px;">
+    
+<div class="col">
+<div>                        <script>window.PlotlyConfig = {MathJaxConfig: 'local'};</script>
+        <script charset="utf-8" src="https://cdn.plot.ly/plotly-3.5.0.min.js" integrity="sha256-fHbNLP+GlIXN+efbQec78UkemUz3NJp7UmfGxC1tNxs=" crossorigin="anonymous"></script>                <div id="f964ca4d-842d-47a2-b38e-92c34cc3ac19" class="plotly-graph-div" style="height:400px; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("f964ca4d-842d-47a2-b38e-92c34cc3ac19")) {                    Plotly.newPlot(                        "f964ca4d-842d-47a2-b38e-92c34cc3ac19",                        [{"hoverinfo":"text","orientation":"h","x":{"dtype":"f8","bdata":"p+40Ehm7sD9mWUEkyoq1Pxj9NJN4M8Q\u002f\u002f2Hj1A\u002f3xT\u002fY94LmORvJP4TegKhN+8o\u002fi7ZJXRSm0T8OOwBzPmDgPwXfe2Kty+U\u002feF2rU8ui8D8="},"y":["10. cat__Sex_F","9. cat__Sex_M","8. num__Viscera weight","7. cat__Sex_I","6. num__Length","5. num__Diameter","4. num__Whole weight","3. num__Height","2. num__Shucked weight","1. num__Shell weight"],"type":"bar"}],                        {"plot_bgcolor":"#fff","showlegend":false,"title":{"text":"Average impact on predicted Rings\u003cbr\u003e(mean absolute SHAP value)"},"template":{"data":{"scatter":[{"type":"scatter"}]}},"yaxis":{"automargin":true},"xaxis":{"automargin":true,"title":{"text":""}},"height":400,"margin":{"b":40,"l":133,"pad":4,"r":40,"t":40}},                        {"responsive": true}                    )                };            </script>        </div>
+</div>
+        
+</div> 
+    
+    </div>
+  </div>
+</div>
+
+</div>
+        
+</div> 
+    
+</div>
+        
+</div> 
+        </div><div>
+<div class="row" style="margin-top: 20px;">
+    
+<div class="col">
+
+<div class="row row-cols-1 g-4" style="margin-top: 20px;">
+    
+<div class="col">
+<div></div>
+</div>
+        
+</div> 
+    
+</div>
+        
+</div> 
+    
+    </div>
+</div>
+    
+</div>
+
+<div class="tab-pane " id="myTab1"
+     role="tabpanel" aria-labelledby="myTab1-tab"> <div></div>
+<div>
+    <div>
+    
+<div class="row" style="margin-top: 20px;">
+    
+<div class="col">
+
+<div class="row row-cols-2 g-4" style="margin-top: 20px;">
+    
+<div class="col">
+
+<div class="card h-100" >
+  <div class="card-header"><h3 class="card-title">Model Summary</h3></div>
+  <div class="card-body">
+    <div class="w-100">
+    
+<div class="row" style="margin-top: 20px;">
+    
+<div class="col">
+
+<table class="table">
+  <thead>
+    <tr>
+      <th scope="col">metric</th>
+      <th scope="col">Score</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>mean-squared-error</td>
+      <td>7.424</td>
+    </tr>
+    <tr>
+      <td>root-mean-squared-error</td>
+      <td>2.725</td>
+    </tr>
+    <tr>
+      <td>mean-absolute-error</td>
+      <td>1.811</td>
+    </tr>
+    <tr>
+      <td>mean-absolute-percentage-error</td>
+      <td>0.159</td>
+    </tr>
+    <tr>
+      <td>R-squared</td>
+      <td>0.552</td>
+    </tr>
+
+  </tbody>
+</table>
+    
+</div>
+        
+</div> 
+    
+    </div>
+  </div>
+</div>
+
+</div>
+        
+<div class="col">
+
+<div class="card h-100" >
+  <div class="card-header"><h3 class="card-title">Predicted vs Actual</h3></div>
+  <div class="card-body">
+    <div class="w-100">
+    
+<div class="row" style="margin-top: 20px;">
+    
+<div class="col">
+<div>                        <script>window.PlotlyConfig = {MathJaxConfig: 'local'};</script>
+        <script charset="utf-8" src="https://cdn.plot.ly/plotly-3.5.0.min.js" integrity="sha256-fHbNLP+GlIXN+efbQec78UkemUz3NJp7UmfGxC1tNxs=" crossorigin="anonymous"></script>                <div id="452604dc-4120-4573-9b75-579c0ef1dcde" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("452604dc-4120-4573-9b75-579c0ef1dcde")) {                    Plotly.newPlot(                        "452604dc-4120-4573-9b75-579c0ef1dcde",                        [{"hoverinfo":"text","mode":"markers","name":"","text":["Index: 866\u003cbr\u003eObserved: 9.000\u003cbr\u003ePrediction: 10.783","Index: 1483\u003cbr\u003eObserved: 8.000\u003cbr\u003ePrediction: 9.133","Index: 599\u003cbr\u003eObserved: 16.000\u003cbr\u003ePrediction: 13.995","Index: 1702\u003cbr\u003eObserved: 9.000\u003cbr\u003ePrediction: 10.711","Index: 670\u003cbr\u003eObserved: 14.000\u003cbr\u003ePrediction: 12.439","Index: 2430\u003cbr\u003eObserved: 11.000\u003cbr\u003ePrediction: 8.938","Index: 1590\u003cbr\u003eObserved: 7.000\u003cbr\u003ePrediction: 8.504","Index: 949\u003cbr\u003eObserved: 6.000\u003cbr\u003ePrediction: 8.569","Index: 4026\u003cbr\u003eObserved: 7.000\u003cbr\u003ePrediction: 6.645","Index: 3668\u003cbr\u003eObserved: 10.000\u003cbr\u003ePrediction: 10.494","Index: 351\u003cbr\u003eObserved: 22.000\u003cbr\u003ePrediction: 12.235","Index: 175\u003cbr\u003eObserved: 7.000\u003cbr\u003ePrediction: 7.121","Index: 807\u003cbr\u003eObserved: 15.000\u003cbr\u003ePrediction: 12.106","Index: 393\u003cbr\u003eObserved: 9.000\u003cbr\u003ePrediction: 7.592","Index: 2881\u003cbr\u003eObserved: 8.000\u003cbr\u003ePrediction: 8.489","Index: 432\u003cbr\u003eObserved: 18.000\u003cbr\u003ePrediction: 13.315","Index: 179\u003cbr\u003eObserved: 11.000\u003cbr\u003ePrediction: 11.389","Index: 308\u003cbr\u003eObserved: 14.000\u003cbr\u003ePrediction: 9.730","Index: 1979\u003cbr\u003eObserved: 13.000\u003cbr\u003ePrediction: 12.543","Index: 2648\u003cbr\u003eObserved: 9.000\u003cbr\u003ePrediction: 8.341","Index: 166\u003cbr\u003eObserved: 20.000\u003cbr\u003ePrediction: 15.812","Index: 1419\u003cbr\u003eObserved: 12.000\u003cbr\u003ePrediction: 10.535","Index: 1377\u003cbr\u003eObserved: 12.000\u003cbr\u003ePrediction: 10.575","Index: 1688\u003cbr\u003eObserved: 11.000\u003cbr\u003ePrediction: 10.514","Index: 1653\u003cbr\u003eObserved: 10.000\u003cbr\u003ePrediction: 9.421","Index: 2283\u003cbr\u003eObserved: 7.000\u003cbr\u003ePrediction: 7.757","Index: 4035\u003cbr\u003eObserved: 11.000\u003cbr\u003ePrediction: 9.163","Index: 4059\u003cbr\u003eObserved: 8.000\u003cbr\u003ePrediction: 7.846","Index: 1641\u003cbr\u003eObserved: 9.000\u003cbr\u003ePrediction: 9.253","Index: 3728\u003cbr\u003eObserved: 10.000\u003cbr\u003ePrediction: 11.285","Index: 4110\u003cbr\u003eObserved: 9.000\u003cbr\u003ePrediction: 11.172","Index: 2792\u003cbr\u003eObserved: 10.000\u003cbr\u003ePrediction: 10.651","Index: 1829\u003cbr\u003eObserved: 6.000\u003cbr\u003ePrediction: 6.771","Index: 690\u003cbr\u003eObserved: 10.000\u003cbr\u003ePrediction: 11.770","Index: 1578\u003cbr\u003eObserved: 8.000\u003cbr\u003ePrediction: 9.191","Index: 990\u003cbr\u003eObserved: 9.000\u003cbr\u003ePrediction: 9.473","Index: 3632\u003cbr\u003eObserved: 5.000\u003cbr\u003ePrediction: 6.115","Index: 238\u003cbr\u003eObserved: 3.000\u003cbr\u003ePrediction: 3.805","Index: 3186\u003cbr\u003eObserved: 6.000\u003cbr\u003ePrediction: 9.179","Index: 907\u003cbr\u003eObserved: 6.000\u003cbr\u003ePrediction: 7.178","Index: 1422\u003cbr\u003eObserved: 12.000\u003cbr\u003ePrediction: 12.140","Index: 3148\u003cbr\u003eObserved: 12.000\u003cbr\u003ePrediction: 15.721","Index: 3237\u003cbr\u003eObserved: 18.000\u003cbr\u003ePrediction: 10.918","Index: 1117\u003cbr\u003eObserved: 8.000\u003cbr\u003ePrediction: 8.747","Index: 3210\u003cbr\u003eObserved: 12.000\u003cbr\u003ePrediction: 10.385","Index: 1421\u003cbr\u003eObserved: 13.000\u003cbr\u003ePrediction: 10.950","Index: 3957\u003cbr\u003eObserved: 10.000\u003cbr\u003ePrediction: 10.372","Index: 1338\u003cbr\u003eObserved: 10.000\u003cbr\u003ePrediction: 9.330","Index: 734\u003cbr\u003eObserved: 18.000\u003cbr\u003ePrediction: 12.854","Index: 149\u003cbr\u003eObserved: 4.000\u003cbr\u003ePrediction: 4.723","Index: 3407\u003cbr\u003eObserved: 6.000\u003cbr\u003ePrediction: 6.697","Index: 270\u003cbr\u003eObserved: 22.000\u003cbr\u003ePrediction: 15.871","Index: 1862\u003cbr\u003eObserved: 8.000\u003cbr\u003ePrediction: 8.400","Index: 465\u003cbr\u003eObserved: 5.000\u003cbr\u003ePrediction: 4.189","Index: 2005\u003cbr\u003eObserved: 7.000\u003cbr\u003ePrediction: 6.564","Index: 3658\u003cbr\u003eObserved: 10.000\u003cbr\u003ePrediction: 10.547","Index: 505\u003cbr\u003eObserved: 15.000\u003cbr\u003ePrediction: 10.035","Index: 2344\u003cbr\u003eObserved: 21.000\u003cbr\u003ePrediction: 12.592","Index: 1912\u003cbr\u003eObserved: 10.000\u003cbr\u003ePrediction: 9.700","Index: 3315\u003cbr\u003eObserved: 9.000\u003cbr\u003ePrediction: 8.612","Index: 865\u003cbr\u003eObserved: 10.000\u003cbr\u003ePrediction: 10.470","Index: 1736\u003cbr\u003eObserved: 13.000\u003cbr\u003ePrediction: 13.397","Index: 1926\u003cbr\u003eObserved: 11.000\u003cbr\u003ePrediction: 10.157","Index: 3409\u003cbr\u003eObserved: 7.000\u003cbr\u003ePrediction: 7.014","Index: 2111\u003cbr\u003eObserved: 9.000\u003cbr\u003ePrediction: 7.505","Index: 1730\u003cbr\u003eObserved: 11.000\u003cbr\u003ePrediction: 10.543","Index: 1057\u003cbr\u003eObserved: 4.000\u003cbr\u003ePrediction: 4.512","Index: 1432\u003cbr\u003eObserved: 5.000\u003cbr\u003ePrediction: 6.781","Index: 1467\u003cbr\u003eObserved: 7.000\u003cbr\u003ePrediction: 8.301","Index: 96\u003cbr\u003eObserved: 9.000\u003cbr\u003ePrediction: 12.080","Index: 1721\u003cbr\u003eObserved: 10.000\u003cbr\u003ePrediction: 10.841","Index: 196\u003cbr\u003eObserved: 11.000\u003cbr\u003ePrediction: 12.538","Index: 2325\u003cbr\u003eObserved: 10.000\u003cbr\u003ePrediction: 9.978","Index: 1769\u003cbr\u003eObserved: 7.000\u003cbr\u003ePrediction: 8.331","Index: 3361\u003cbr\u003eObserved: 9.000\u003cbr\u003ePrediction: 8.702","Index: 2615\u003cbr\u003eObserved: 12.000\u003cbr\u003ePrediction: 10.964","Index: 314\u003cbr\u003eObserved: 23.000\u003cbr\u003ePrediction: 13.420","Index: 2266\u003cbr\u003eObserved: 14.000\u003cbr\u003ePrediction: 10.677","Index: 150\u003cbr\u003eObserved: 15.000\u003cbr\u003ePrediction: 10.573","Index: 1114\u003cbr\u003eObserved: 9.000\u003cbr\u003ePrediction: 11.058","Index: 3277\u003cbr\u003eObserved: 15.000\u003cbr\u003ePrediction: 12.255","Index: 3282\u003cbr\u003eObserved: 13.000\u003cbr\u003ePrediction: 11.607","Index: 4139\u003cbr\u003eObserved: 10.000\u003cbr\u003ePrediction: 10.641","Index: 1094\u003cbr\u003eObserved: 6.000\u003cbr\u003ePrediction: 8.630","Index: 1235\u003cbr\u003eObserved: 7.000\u003cbr\u003ePrediction: 6.941","Index: 70\u003cbr\u003eObserved: 13.000\u003cbr\u003ePrediction: 12.624","Index: 3811\u003cbr\u003eObserved: 9.000\u003cbr\u003ePrediction: 10.309","Index: 534\u003cbr\u003eObserved: 10.000\u003cbr\u003ePrediction: 9.410","Index: 33\u003cbr\u003eObserved: 19.000\u003cbr\u003ePrediction: 11.004","Index: 3393\u003cbr\u003eObserved: 10.000\u003cbr\u003ePrediction: 11.537","Index: 800\u003cbr\u003eObserved: 10.000\u003cbr\u003ePrediction: 10.798","Index: 596\u003cbr\u003eObserved: 9.000\u003cbr\u003ePrediction: 11.698","Index: 1509\u003cbr\u003eObserved: 11.000\u003cbr\u003ePrediction: 10.297","Index: 4148\u003cbr\u003eObserved: 11.000\u003cbr\u003ePrediction: 11.073","Index: 1962\u003cbr\u003eObserved: 10.000\u003cbr\u003ePrediction: 11.383","Index: 2760\u003cbr\u003eObserved: 10.000\u003cbr\u003ePrediction: 9.281","Index: 2509\u003cbr\u003eObserved: 6.000\u003cbr\u003ePrediction: 6.930","Index: 2328\u003cbr\u003eObserved: 15.000\u003cbr\u003ePrediction: 10.937","Index: 2519\u003cbr\u003eObserved: 7.000\u003cbr\u003ePrediction: 11.245","Index: 1222\u003cbr\u003eObserved: 7.000\u003cbr\u003ePrediction: 7.058"],"x":{"dtype":"f8","bdata":"AAAAAAAAIkAAAAAAAAAgQAAAAAAAADBAAAAAAAAAIkAAAAAAAAAsQAAAAAAAACZAAAAAAAAAHEAAAAAAAAAYQAAAAAAAABxAAAAAAAAAJEAAAAAAAAA2QAAAAAAAABxAAAAAAAAALkAAAAAAAAAiQAAAAAAAACBAAAAAAAAAMkAAAAAAAAAmQAAAAAAAACxAAAAAAAAAKkAAAAAAAAAiQAAAAAAAADRAAAAAAAAAKEAAAAAAAAAoQAAAAAAAACZAAAAAAAAAJEAAAAAAAAAcQAAAAAAAACZAAAAAAAAAIEAAAAAAAAAiQAAAAAAAACRAAAAAAAAAIkAAAAAAAAAkQAAAAAAAABhAAAAAAAAAJEAAAAAAAAAgQAAAAAAAACJAAAAAAAAAFEAAAAAAAAAIQAAAAAAAABhAAAAAAAAAGEAAAAAAAAAoQAAAAAAAAChAAAAAAAAAMkAAAAAAAAAgQAAAAAAAAChAAAAAAAAAKkAAAAAAAAAkQAAAAAAAACRAAAAAAAAAMkAAAAAAAAAQQAAAAAAAABhAAAAAAAAANkAAAAAAAAAgQAAAAAAAABRAAAAAAAAAHEAAAAAAAAAkQAAAAAAAAC5AAAAAAAAANUAAAAAAAAAkQAAAAAAAACJAAAAAAAAAJEAAAAAAAAAqQAAAAAAAACZAAAAAAAAAHEAAAAAAAAAiQAAAAAAAACZAAAAAAAAAEEAAAAAAAAAUQAAAAAAAABxAAAAAAAAAIkAAAAAAAAAkQAAAAAAAACZAAAAAAAAAJEAAAAAAAAAcQAAAAAAAACJAAAAAAAAAKEAAAAAAAAA3QAAAAAAAACxAAAAAAAAALkAAAAAAAAAiQAAAAAAAAC5AAAAAAAAAKkAAAAAAAAAkQAAAAAAAABhAAAAAAAAAHEAAAAAAAAAqQAAAAAAAACJAAAAAAAAAJEAAAAAAAAAzQAAAAAAAACRAAAAAAAAAJEAAAAAAAAAiQAAAAAAAACZAAAAAAAAAJkAAAAAAAAAkQAAAAAAAACRAAAAAAAAAGEAAAAAAAAAuQAAAAAAAABxAAAAAAAAAHEA="},"y":{"dtype":"f8","bdata":"wJaq5aSQJUD56N1HV0QiQF3qUZWv\u002fStAHjQh7PJrJUB\u002fg9Afl+AoQPKmSnsd4CFAsmNqA9gBIUDT0o1qPSMhQLO8MfFklBpAwFYnpbn8JECLzGq7QngoQDRRuQTcexxAskELhiU2KEBLUEUmSV4eQKSyy5Jn+iBANawhilahKkDhuTEi9sYmQKdXBDqTdSNAUOHEuSIWKUBsiSjThK4gQOLAiiWjny9AFYmhNtMRJUATVIKcoyYlQGNH6dBlByVA\u002fRB6wqbXIkB6mBAoDQcfQDX2YSBOUyJA2TmlPmliH0A+D7MlkYEiQFfeKx8FkiZAsxYvTRpYJkA+oUL3hE0lQPSR24tmFRtAftml73iKJ0BpV03Lx2EiQKgRFKhn8iJAChV1JLl1GEAmoZEfNXAOQLgUVkHRWyJACQ8+sgK2HECn7i3mcUcoQIPTeZ8RcS9Ak2uzWTzWJUDLRXfvg34hQOdj\u002f8s2xSRAyhlKMYzmJUBgSaz2ZL4kQN8mAz67qCJAwyyZ2DO1KUDsnf8wbOQSQPf41aJGyRpAvjnRjeu9L0C+PkZap8wgQCGYYmjzwRBAUi9+j0FBGkC3GrzIExglQAy3aTAmEiRAmL0st+ouKUCjO8IvO2YjQHdT\u002fRCTOSFAMSoGGWbwJEC4rO1XAssqQHmGoTcrUCRAKjcBbd8NHEBXkQ\u002fYhgUeQNAhoMFEFiVAENo06U4MEkBN9hanth8bQDZNf1ACmiBA2UGg7OkoKEBYbdWVh64lQGY1CmJzEylA6Q0lybT0I0AX36IthqkgQL2pqi4xZyFA6hs2o6DtJUBLxz6u49YqQDTl7g+vWiVA3KS4KG0lJUD1HtTjeB0mQATdGTGmgihA0I52\u002fgA3J0CFRbeqXUglQNOv41+zQiFAr09\u002fOvzDG0BqcDXPbT8pQPlCCg1TniRAXuZgywnSIkDr6DAvCgImQPy8JN3NEidAsejdJrmYJUBpm1gHUGUnQAaKFZnslyRA8IWhGIAlJkCxB9ZGJsQmQLD57ijkjyJAIfRFpaq4G0DkNzqX8t8lQKfUen6mfSZAaCRKmHU7HEA="},"type":"scattergl"},{"hoverinfo":"none","mode":"lines","name":"","x":{"dtype":"f8","bdata":"AAAAAAAACEAAAAAAAAAQQAAAAAAAABBAAAAAAAAAFEAAAAAAAAAUQAAAAAAAABRAAAAAAAAAGEAAAAAAAAAYQAAAAAAAABhAAAAAAAAAGEAAAAAAAAAYQAAAAAAAABhAAAAAAAAAGEAAAAAAAAAcQAAAAAAAABxAAAAAAAAAHEAAAAAAAAAcQAAAAAAAABxAAAAAAAAAHEAAAAAAAAAcQAAAAAAAABxAAAAAAAAAHEAAAAAAAAAcQAAAAAAAABxAAAAAAAAAIEAAAAAAAAAgQAAAAAAAACBAAAAAAAAAIEAAAAAAAAAgQAAAAAAAACBAAAAAAAAAIkAAAAAAAAAiQAAAAAAAACJAAAAAAAAAIkAAAAAAAAAiQAAAAAAAACJAAAAAAAAAIkAAAAAAAAAiQAAAAAAAACJAAAAAAAAAIkAAAAAAAAAiQAAAAAAAACJAAAAAAAAAIkAAAAAAAAAiQAAAAAAAACRAAAAAAAAAJEAAAAAAAAAkQAAAAAAAACRAAAAAAAAAJEAAAAAAAAAkQAAAAAAAACRAAAAAAAAAJEAAAAAAAAAkQAAAAAAAACRAAAAAAAAAJEAAAAAAAAAkQAAAAAAAACRAAAAAAAAAJEAAAAAAAAAkQAAAAAAAACRAAAAAAAAAJEAAAAAAAAAkQAAAAAAAACZAAAAAAAAAJkAAAAAAAAAmQAAAAAAAACZAAAAAAAAAJkAAAAAAAAAmQAAAAAAAACZAAAAAAAAAJkAAAAAAAAAmQAAAAAAAAChAAAAAAAAAKEAAAAAAAAAoQAAAAAAAAChAAAAAAAAAKEAAAAAAAAAoQAAAAAAAACpAAAAAAAAAKkAAAAAAAAAqQAAAAAAAACpAAAAAAAAAKkAAAAAAAAAsQAAAAAAAACxAAAAAAAAALEAAAAAAAAAuQAAAAAAAAC5AAAAAAAAALkAAAAAAAAAuQAAAAAAAAC5AAAAAAAAAMEAAAAAAAAAyQAAAAAAAADJAAAAAAAAAMkAAAAAAAAAzQAAAAAAAADRAAAAAAAAANUAAAAAAAAA2QAAAAAAAADZAAAAAAAAAN0A="},"y":{"dtype":"f8","bdata":"AAAAAAAACEAAAAAAAAAQQAAAAAAAABBAAAAAAAAAFEAAAAAAAAAUQAAAAAAAABRAAAAAAAAAGEAAAAAAAAAYQAAAAAAAABhAAAAAAAAAGEAAAAAAAAAYQAAAAAAAABhAAAAAAAAAGEAAAAAAAAAcQAAAAAAAABxAAAAAAAAAHEAAAAAAAAAcQAAAAAAAABxAAAAAAAAAHEAAAAAAAAAcQAAAAAAAABxAAAAAAAAAHEAAAAAAAAAcQAAAAAAAABxAAAAAAAAAIEAAAAAAAAAgQAAAAAAAACBAAAAAAAAAIEAAAAAAAAAgQAAAAAAAACBAAAAAAAAAIkAAAAAAAAAiQAAAAAAAACJAAAAAAAAAIkAAAAAAAAAiQAAAAAAAACJAAAAAAAAAIkAAAAAAAAAiQAAAAAAAACJAAAAAAAAAIkAAAAAAAAAiQAAAAAAAACJAAAAAAAAAIkAAAAAAAAAiQAAAAAAAACRAAAAAAAAAJEAAAAAAAAAkQAAAAAAAACRAAAAAAAAAJEAAAAAAAAAkQAAAAAAAACRAAAAAAAAAJEAAAAAAAAAkQAAAAAAAACRAAAAAAAAAJEAAAAAAAAAkQAAAAAAAACRAAAAAAAAAJEAAAAAAAAAkQAAAAAAAACRAAAAAAAAAJEAAAAAAAAAkQAAAAAAAACZAAAAAAAAAJkAAAAAAAAAmQAAAAAAAACZAAAAAAAAAJkAAAAAAAAAmQAAAAAAAACZAAAAAAAAAJkAAAAAAAAAmQAAAAAAAAChAAAAAAAAAKEAAAAAAAAAoQAAAAAAAAChAAAAAAAAAKEAAAAAAAAAoQAAAAAAAACpAAAAAAAAAKkAAAAAAAAAqQAAAAAAAACpAAAAAAAAAKkAAAAAAAAAsQAAAAAAAACxAAAAAAAAALEAAAAAAAAAuQAAAAAAAAC5AAAAAAAAALkAAAAAAAAAuQAAAAAAAAC5AAAAAAAAAMEAAAAAAAAAyQAAAAAAAADJAAAAAAAAAMkAAAAAAAAAzQAAAAAAAADRAAAAAAAAANUAAAAAAAAA2QAAAAAAAADZAAAAAAAAAN0A="},"type":"scattergl"}],                        {"hovermode":"closest","plot_bgcolor":"#fff","title":{"text":"Predicted Rings vs Observed Rings"},"xaxis":{"title":{"text":"Observed Rings"}},"yaxis":{"title":{"text":"Predicted Rings"}},"template":{"data":{"scatter":[{"type":"scatter"}]}},"margin":{"t":40,"b":40,"l":40,"r":40}},                        {"responsive": true}                    )                };            </script>        </div>
+</div>
+        
+</div> 
+    
+    </div>
+  </div>
+</div>
+
+</div>
+        
+</div> 
+    
+</div>
+        
+</div> 
+        </div><div>
+<div class="row" style="margin-top: 20px;">
+    
+<div class="col">
+
+<div class="row row-cols-2 g-4" style="margin-top: 20px;">
+    
+<div class="col">
+
+<div class="card h-100" >
+  <div class="card-header"><h3 class="card-title">Residuals</h3></div>
+  <div class="card-body">
+    <div class="w-100">
+    
+<div class="row" style="margin-top: 20px;">
+    
+<div class="col">
+<div>                        <script>window.PlotlyConfig = {MathJaxConfig: 'local'};</script>
+        <script charset="utf-8" src="https://cdn.plot.ly/plotly-3.5.0.min.js" integrity="sha256-fHbNLP+GlIXN+efbQec78UkemUz3NJp7UmfGxC1tNxs=" crossorigin="anonymous"></script>                <div id="29079221-126a-4497-9026-22da4be0be76" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("29079221-126a-4497-9026-22da4be0be76")) {                    Plotly.newPlot(                        "29079221-126a-4497-9026-22da4be0be76",                        [{"hoverinfo":"text","mode":"markers","name":"residuals (y-preds)","text":["Index: 866\u003cbr\u003eObserved: 9.000\u003cbr\u003ePrediction: 10.783\u003cbr\u003eResidual: -1.783","Index: 1483\u003cbr\u003eObserved: 8.000\u003cbr\u003ePrediction: 9.133\u003cbr\u003eResidual: -1.133","Index: 599\u003cbr\u003eObserved: 16.000\u003cbr\u003ePrediction: 13.995\u003cbr\u003eResidual: 2.005","Index: 1702\u003cbr\u003eObserved: 9.000\u003cbr\u003ePrediction: 10.711\u003cbr\u003eResidual: -1.711","Index: 670\u003cbr\u003eObserved: 14.000\u003cbr\u003ePrediction: 12.439\u003cbr\u003eResidual: 1.561","Index: 2430\u003cbr\u003eObserved: 11.000\u003cbr\u003ePrediction: 8.938\u003cbr\u003eResidual: 2.062","Index: 1590\u003cbr\u003eObserved: 7.000\u003cbr\u003ePrediction: 8.504\u003cbr\u003eResidual: -1.504","Index: 949\u003cbr\u003eObserved: 6.000\u003cbr\u003ePrediction: 8.569\u003cbr\u003eResidual: -2.569","Index: 4026\u003cbr\u003eObserved: 7.000\u003cbr\u003ePrediction: 6.645\u003cbr\u003eResidual: 0.355","Index: 3668\u003cbr\u003eObserved: 10.000\u003cbr\u003ePrediction: 10.494\u003cbr\u003eResidual: -0.494","Index: 351\u003cbr\u003eObserved: 22.000\u003cbr\u003ePrediction: 12.235\u003cbr\u003eResidual: 9.765","Index: 175\u003cbr\u003eObserved: 7.000\u003cbr\u003ePrediction: 7.121\u003cbr\u003eResidual: -0.121","Index: 807\u003cbr\u003eObserved: 15.000\u003cbr\u003ePrediction: 12.106\u003cbr\u003eResidual: 2.894","Index: 393\u003cbr\u003eObserved: 9.000\u003cbr\u003ePrediction: 7.592\u003cbr\u003eResidual: 1.408","Index: 2881\u003cbr\u003eObserved: 8.000\u003cbr\u003ePrediction: 8.489\u003cbr\u003eResidual: -0.489","Index: 432\u003cbr\u003eObserved: 18.000\u003cbr\u003ePrediction: 13.315\u003cbr\u003eResidual: 4.685","Index: 179\u003cbr\u003eObserved: 11.000\u003cbr\u003ePrediction: 11.389\u003cbr\u003eResidual: -0.389","Index: 308\u003cbr\u003eObserved: 14.000\u003cbr\u003ePrediction: 9.730\u003cbr\u003eResidual: 4.270","Index: 1979\u003cbr\u003eObserved: 13.000\u003cbr\u003ePrediction: 12.543\u003cbr\u003eResidual: 0.457","Index: 2648\u003cbr\u003eObserved: 9.000\u003cbr\u003ePrediction: 8.341\u003cbr\u003eResidual: 0.659","Index: 166\u003cbr\u003eObserved: 20.000\u003cbr\u003ePrediction: 15.812\u003cbr\u003eResidual: 4.188","Index: 1419\u003cbr\u003eObserved: 12.000\u003cbr\u003ePrediction: 10.535\u003cbr\u003eResidual: 1.465","Index: 1377\u003cbr\u003eObserved: 12.000\u003cbr\u003ePrediction: 10.575\u003cbr\u003eResidual: 1.425","Index: 1688\u003cbr\u003eObserved: 11.000\u003cbr\u003ePrediction: 10.514\u003cbr\u003eResidual: 0.486","Index: 1653\u003cbr\u003eObserved: 10.000\u003cbr\u003ePrediction: 9.421\u003cbr\u003eResidual: 0.579","Index: 2283\u003cbr\u003eObserved: 7.000\u003cbr\u003ePrediction: 7.757\u003cbr\u003eResidual: -0.757","Index: 4035\u003cbr\u003eObserved: 11.000\u003cbr\u003ePrediction: 9.163\u003cbr\u003eResidual: 1.837","Index: 4059\u003cbr\u003eObserved: 8.000\u003cbr\u003ePrediction: 7.846\u003cbr\u003eResidual: 0.154","Index: 1641\u003cbr\u003eObserved: 9.000\u003cbr\u003ePrediction: 9.253\u003cbr\u003eResidual: -0.253","Index: 3728\u003cbr\u003eObserved: 10.000\u003cbr\u003ePrediction: 11.285\u003cbr\u003eResidual: -1.285","Index: 4110\u003cbr\u003eObserved: 9.000\u003cbr\u003ePrediction: 11.172\u003cbr\u003eResidual: -2.172","Index: 2792\u003cbr\u003eObserved: 10.000\u003cbr\u003ePrediction: 10.651\u003cbr\u003eResidual: -0.651","Index: 1829\u003cbr\u003eObserved: 6.000\u003cbr\u003ePrediction: 6.771\u003cbr\u003eResidual: -0.771","Index: 690\u003cbr\u003eObserved: 10.000\u003cbr\u003ePrediction: 11.770\u003cbr\u003eResidual: -1.770","Index: 1578\u003cbr\u003eObserved: 8.000\u003cbr\u003ePrediction: 9.191\u003cbr\u003eResidual: -1.191","Index: 990\u003cbr\u003eObserved: 9.000\u003cbr\u003ePrediction: 9.473\u003cbr\u003eResidual: -0.473","Index: 3632\u003cbr\u003eObserved: 5.000\u003cbr\u003ePrediction: 6.115\u003cbr\u003eResidual: -1.115","Index: 238\u003cbr\u003eObserved: 3.000\u003cbr\u003ePrediction: 3.805\u003cbr\u003eResidual: -0.805","Index: 3186\u003cbr\u003eObserved: 6.000\u003cbr\u003ePrediction: 9.179\u003cbr\u003eResidual: -3.179","Index: 907\u003cbr\u003eObserved: 6.000\u003cbr\u003ePrediction: 7.178\u003cbr\u003eResidual: -1.178","Index: 1422\u003cbr\u003eObserved: 12.000\u003cbr\u003ePrediction: 12.140\u003cbr\u003eResidual: -0.140","Index: 3148\u003cbr\u003eObserved: 12.000\u003cbr\u003ePrediction: 15.721\u003cbr\u003eResidual: -3.721","Index: 3237\u003cbr\u003eObserved: 18.000\u003cbr\u003ePrediction: 10.918\u003cbr\u003eResidual: 7.082","Index: 1117\u003cbr\u003eObserved: 8.000\u003cbr\u003ePrediction: 8.747\u003cbr\u003eResidual: -0.747","Index: 3210\u003cbr\u003eObserved: 12.000\u003cbr\u003ePrediction: 10.385\u003cbr\u003eResidual: 1.615","Index: 1421\u003cbr\u003eObserved: 13.000\u003cbr\u003ePrediction: 10.950\u003cbr\u003eResidual: 2.050","Index: 3957\u003cbr\u003eObserved: 10.000\u003cbr\u003ePrediction: 10.372\u003cbr\u003eResidual: -0.372","Index: 1338\u003cbr\u003eObserved: 10.000\u003cbr\u003ePrediction: 9.330\u003cbr\u003eResidual: 0.670","Index: 734\u003cbr\u003eObserved: 18.000\u003cbr\u003ePrediction: 12.854\u003cbr\u003eResidual: 5.146","Index: 149\u003cbr\u003eObserved: 4.000\u003cbr\u003ePrediction: 4.723\u003cbr\u003eResidual: -0.723","Index: 3407\u003cbr\u003eObserved: 6.000\u003cbr\u003ePrediction: 6.697\u003cbr\u003eResidual: -0.697","Index: 270\u003cbr\u003eObserved: 22.000\u003cbr\u003ePrediction: 15.871\u003cbr\u003eResidual: 6.129","Index: 1862\u003cbr\u003eObserved: 8.000\u003cbr\u003ePrediction: 8.400\u003cbr\u003eResidual: -0.400","Index: 465\u003cbr\u003eObserved: 5.000\u003cbr\u003ePrediction: 4.189\u003cbr\u003eResidual: 0.811","Index: 2005\u003cbr\u003eObserved: 7.000\u003cbr\u003ePrediction: 6.564\u003cbr\u003eResidual: 0.436","Index: 3658\u003cbr\u003eObserved: 10.000\u003cbr\u003ePrediction: 10.547\u003cbr\u003eResidual: -0.547","Index: 505\u003cbr\u003eObserved: 15.000\u003cbr\u003ePrediction: 10.035\u003cbr\u003eResidual: 4.965","Index: 2344\u003cbr\u003eObserved: 21.000\u003cbr\u003ePrediction: 12.592\u003cbr\u003eResidual: 8.408","Index: 1912\u003cbr\u003eObserved: 10.000\u003cbr\u003ePrediction: 9.700\u003cbr\u003eResidual: 0.300","Index: 3315\u003cbr\u003eObserved: 9.000\u003cbr\u003ePrediction: 8.612\u003cbr\u003eResidual: 0.388","Index: 865\u003cbr\u003eObserved: 10.000\u003cbr\u003ePrediction: 10.470\u003cbr\u003eResidual: -0.470","Index: 1736\u003cbr\u003eObserved: 13.000\u003cbr\u003ePrediction: 13.397\u003cbr\u003eResidual: -0.397","Index: 1926\u003cbr\u003eObserved: 11.000\u003cbr\u003ePrediction: 10.157\u003cbr\u003eResidual: 0.843","Index: 3409\u003cbr\u003eObserved: 7.000\u003cbr\u003ePrediction: 7.014\u003cbr\u003eResidual: -0.014","Index: 2111\u003cbr\u003eObserved: 9.000\u003cbr\u003ePrediction: 7.505\u003cbr\u003eResidual: 1.495","Index: 1730\u003cbr\u003eObserved: 11.000\u003cbr\u003ePrediction: 10.543\u003cbr\u003eResidual: 0.457","Index: 1057\u003cbr\u003eObserved: 4.000\u003cbr\u003ePrediction: 4.512\u003cbr\u003eResidual: -0.512","Index: 1432\u003cbr\u003eObserved: 5.000\u003cbr\u003ePrediction: 6.781\u003cbr\u003eResidual: -1.781","Index: 1467\u003cbr\u003eObserved: 7.000\u003cbr\u003ePrediction: 8.301\u003cbr\u003eResidual: -1.301","Index: 96\u003cbr\u003eObserved: 9.000\u003cbr\u003ePrediction: 12.080\u003cbr\u003eResidual: -3.080","Index: 1721\u003cbr\u003eObserved: 10.000\u003cbr\u003ePrediction: 10.841\u003cbr\u003eResidual: -0.841","Index: 196\u003cbr\u003eObserved: 11.000\u003cbr\u003ePrediction: 12.538\u003cbr\u003eResidual: -1.538","Index: 2325\u003cbr\u003eObserved: 10.000\u003cbr\u003ePrediction: 9.978\u003cbr\u003eResidual: 0.022","Index: 1769\u003cbr\u003eObserved: 7.000\u003cbr\u003ePrediction: 8.331\u003cbr\u003eResidual: -1.331","Index: 3361\u003cbr\u003eObserved: 9.000\u003cbr\u003ePrediction: 8.702\u003cbr\u003eResidual: 0.298","Index: 2615\u003cbr\u003eObserved: 12.000\u003cbr\u003ePrediction: 10.964\u003cbr\u003eResidual: 1.036","Index: 314\u003cbr\u003eObserved: 23.000\u003cbr\u003ePrediction: 13.420\u003cbr\u003eResidual: 9.580","Index: 2266\u003cbr\u003eObserved: 14.000\u003cbr\u003ePrediction: 10.677\u003cbr\u003eResidual: 3.323","Index: 150\u003cbr\u003eObserved: 15.000\u003cbr\u003ePrediction: 10.573\u003cbr\u003eResidual: 4.427","Index: 1114\u003cbr\u003eObserved: 9.000\u003cbr\u003ePrediction: 11.058\u003cbr\u003eResidual: -2.058","Index: 3277\u003cbr\u003eObserved: 15.000\u003cbr\u003ePrediction: 12.255\u003cbr\u003eResidual: 2.745","Index: 3282\u003cbr\u003eObserved: 13.000\u003cbr\u003ePrediction: 11.607\u003cbr\u003eResidual: 1.393","Index: 4139\u003cbr\u003eObserved: 10.000\u003cbr\u003ePrediction: 10.641\u003cbr\u003eResidual: -0.641","Index: 1094\u003cbr\u003eObserved: 6.000\u003cbr\u003ePrediction: 8.630\u003cbr\u003eResidual: -2.630","Index: 1235\u003cbr\u003eObserved: 7.000\u003cbr\u003ePrediction: 6.941\u003cbr\u003eResidual: 0.059","Index: 70\u003cbr\u003eObserved: 13.000\u003cbr\u003ePrediction: 12.624\u003cbr\u003eResidual: 0.376","Index: 3811\u003cbr\u003eObserved: 9.000\u003cbr\u003ePrediction: 10.309\u003cbr\u003eResidual: -1.309","Index: 534\u003cbr\u003eObserved: 10.000\u003cbr\u003ePrediction: 9.410\u003cbr\u003eResidual: 0.590","Index: 33\u003cbr\u003eObserved: 19.000\u003cbr\u003ePrediction: 11.004\u003cbr\u003eResidual: 7.996","Index: 3393\u003cbr\u003eObserved: 10.000\u003cbr\u003ePrediction: 11.537\u003cbr\u003eResidual: -1.537","Index: 800\u003cbr\u003eObserved: 10.000\u003cbr\u003ePrediction: 10.798\u003cbr\u003eResidual: -0.798","Index: 596\u003cbr\u003eObserved: 9.000\u003cbr\u003ePrediction: 11.698\u003cbr\u003eResidual: -2.698","Index: 1509\u003cbr\u003eObserved: 11.000\u003cbr\u003ePrediction: 10.297\u003cbr\u003eResidual: 0.703","Index: 4148\u003cbr\u003eObserved: 11.000\u003cbr\u003ePrediction: 11.073\u003cbr\u003eResidual: -0.073","Index: 1962\u003cbr\u003eObserved: 10.000\u003cbr\u003ePrediction: 11.383\u003cbr\u003eResidual: -1.383","Index: 2760\u003cbr\u003eObserved: 10.000\u003cbr\u003ePrediction: 9.281\u003cbr\u003eResidual: 0.719","Index: 2509\u003cbr\u003eObserved: 6.000\u003cbr\u003ePrediction: 6.930\u003cbr\u003eResidual: -0.930","Index: 2328\u003cbr\u003eObserved: 15.000\u003cbr\u003ePrediction: 10.937\u003cbr\u003eResidual: 4.063","Index: 2519\u003cbr\u003eObserved: 7.000\u003cbr\u003ePrediction: 11.245\u003cbr\u003eResidual: -4.245","Index: 1222\u003cbr\u003eObserved: 7.000\u003cbr\u003ePrediction: 7.058\u003cbr\u003eResidual: -0.058"],"x":{"dtype":"f8","bdata":"wJaq5aSQJUD56N1HV0QiQF3qUZWv\u002fStAHjQh7PJrJUB\u002fg9Afl+AoQPKmSnsd4CFAsmNqA9gBIUDT0o1qPSMhQLO8MfFklBpAwFYnpbn8JECLzGq7QngoQDRRuQTcexxAskELhiU2KEBLUEUmSV4eQKSyy5Jn+iBANawhilahKkDhuTEi9sYmQKdXBDqTdSNAUOHEuSIWKUBsiSjThK4gQOLAiiWjny9AFYmhNtMRJUATVIKcoyYlQGNH6dBlByVA\u002fRB6wqbXIkB6mBAoDQcfQDX2YSBOUyJA2TmlPmliH0A+D7MlkYEiQFfeKx8FkiZAsxYvTRpYJkA+oUL3hE0lQPSR24tmFRtAftml73iKJ0BpV03Lx2EiQKgRFKhn8iJAChV1JLl1GEAmoZEfNXAOQLgUVkHRWyJACQ8+sgK2HECn7i3mcUcoQIPTeZ8RcS9Ak2uzWTzWJUDLRXfvg34hQOdj\u002f8s2xSRAyhlKMYzmJUBgSaz2ZL4kQN8mAz67qCJAwyyZ2DO1KUDsnf8wbOQSQPf41aJGyRpAvjnRjeu9L0C+PkZap8wgQCGYYmjzwRBAUi9+j0FBGkC3GrzIExglQAy3aTAmEiRAmL0st+ouKUCjO8IvO2YjQHdT\u002fRCTOSFAMSoGGWbwJEC4rO1XAssqQHmGoTcrUCRAKjcBbd8NHEBXkQ\u002fYhgUeQNAhoMFEFiVAENo06U4MEkBN9hanth8bQDZNf1ACmiBA2UGg7OkoKEBYbdWVh64lQGY1CmJzEylA6Q0lybT0I0AX36IthqkgQL2pqi4xZyFA6hs2o6DtJUBLxz6u49YqQDTl7g+vWiVA3KS4KG0lJUD1HtTjeB0mQATdGTGmgihA0I52\u002fgA3J0CFRbeqXUglQNOv41+zQiFAr09\u002fOvzDG0BqcDXPbT8pQPlCCg1TniRAXuZgywnSIkDr6DAvCgImQPy8JN3NEidAsejdJrmYJUBpm1gHUGUnQAaKFZnslyRA8IWhGIAlJkCxB9ZGJsQmQLD57ijkjyJAIfRFpaq4G0DkNzqX8t8lQKfUen6mfSZAaCRKmHU7HEA="},"y":{"dtype":"f8","bdata":"ALZULSeF\u002fL\u002fIR+8+uiLyv4xWuKpBCQBA8KAJYZdf+78I5HsBR\u002fv4Pzhk1RKKfwBAkB1TG8AO+L9MSzeq9YwEwNA05OywudY\u002fANjqpDSX3791M5VEvYcjQABNVC4B976\u002fOPnS52knB0DUvupm24b2P4BUdlnyTN+\u002flqe861K9EkAgPDdGxN7Yv7JQ94vZFBFAANZjx6g73T9AaXfNshflPzx+6rS5wBBAWLfzSmZx9z9oX+0b48r2P6AT1+JFE98\u002fMPBe2JOF4j\u002fQw4RAaTjov1hO8PyOZf0\u002f4MRYK9iywz\u002fA52G2JDLQv7jyXvkokPS\u002fzFq8NGlgAcDgEyp0T9jkv6CP3F40q+i\u002f8MsufcdT\u002fL9Iu2paPg7zvwA1ggL1TN6\u002fKFTUkeTW8b+YhEZ+1MDpv+BSWAVFbwnAJDz4yArY8r\u002fAqXuLedzBvwxO531GxA3A2iiZTIdTHECwXHT3Pujnv8jgBKBJ1vk\u002f2JjXOs9lAEAALInVnszXvxCSzR9MdOU\u002feqbNTpiVFEBg7\u002fyHYSPnv7jHrxY1Sua\u002fhIxd5CiEGEDA18dI65TZv\u002fg+67xk8Ok\u002f4AodCOfr2z9wq8GLPIHhv+iRLJ+z2xNAaELTSBXRIECgi7gHmjjTPyCRVeCdzdg\u002fIEbFIMMM3r8Al7X9SmDZv3CY54VM\u002feo\u002fAFRuAtq+i7+kusGf5On3PwDG+8tnN90\u002fgNCmSXdi4L802Vuc2n78v7Bp+oMS0PS\u002fZAeBsqejCMCA1VZdeejqvzCrURCbm\u002fi\u002fAC7ktW2Wlj+4+BZtMUz1v2DIqiraGdM\u002fsCBP5vqS8D+1OMFRHCkjQDBrRMBDlQpASLaOriW1EUDUe1CP43UAwPCLmDtn9QVAgIlLDPhH9j9QWHSr2oXkv0y\u002fjn\u002fNCgXAgChYwOIBrj\u002fA8lEZRhLYP8gXUmiY8vS\u002fIJrxSWPf4j8qLp6h6\u002fsfQODnJelulvi\u002fEIvebZKL6b+kbWIdQJUFwKBfp242geY\u002fAPjCUAzAsr+IPbA2MiH2vwBlEHG9Aec\u002fCKEvKlXF7b84kIvRGkAQQE6p9fxM+xDAADQSJcy6rb8="},"type":"scattergl"},{"hoverinfo":"none","mode":"lines","name":"","x":{"dtype":"f8","bdata":"wJaq5aSQJUD56N1HV0QiQF3qUZWv\u002fStAHjQh7PJrJUB\u002fg9Afl+AoQPKmSnsd4CFAsmNqA9gBIUDT0o1qPSMhQLO8MfFklBpAwFYnpbn8JECLzGq7QngoQDRRuQTcexxAskELhiU2KEBLUEUmSV4eQKSyy5Jn+iBANawhilahKkDhuTEi9sYmQKdXBDqTdSNAUOHEuSIWKUBsiSjThK4gQOLAiiWjny9AFYmhNtMRJUATVIKcoyYlQGNH6dBlByVA\u002fRB6wqbXIkB6mBAoDQcfQDX2YSBOUyJA2TmlPmliH0A+D7MlkYEiQFfeKx8FkiZAsxYvTRpYJkA+oUL3hE0lQPSR24tmFRtAftml73iKJ0BpV03Lx2EiQKgRFKhn8iJAChV1JLl1GEAmoZEfNXAOQLgUVkHRWyJACQ8+sgK2HECn7i3mcUcoQIPTeZ8RcS9Ak2uzWTzWJUDLRXfvg34hQOdj\u002f8s2xSRAyhlKMYzmJUBgSaz2ZL4kQN8mAz67qCJAwyyZ2DO1KUDsnf8wbOQSQPf41aJGyRpAvjnRjeu9L0C+PkZap8wgQCGYYmjzwRBAUi9+j0FBGkC3GrzIExglQAy3aTAmEiRAmL0st+ouKUCjO8IvO2YjQHdT\u002fRCTOSFAMSoGGWbwJEC4rO1XAssqQHmGoTcrUCRAKjcBbd8NHEBXkQ\u002fYhgUeQNAhoMFEFiVAENo06U4MEkBN9hanth8bQDZNf1ACmiBA2UGg7OkoKEBYbdWVh64lQGY1CmJzEylA6Q0lybT0I0AX36IthqkgQL2pqi4xZyFA6hs2o6DtJUBLxz6u49YqQDTl7g+vWiVA3KS4KG0lJUD1HtTjeB0mQATdGTGmgihA0I52\u002fgA3J0CFRbeqXUglQNOv41+zQiFAr09\u002fOvzDG0BqcDXPbT8pQPlCCg1TniRAXuZgywnSIkDr6DAvCgImQPy8JN3NEidAsejdJrmYJUBpm1gHUGUnQAaKFZnslyRA8IWhGIAlJkCxB9ZGJsQmQLD57ijkjyJAIfRFpaq4G0DkNzqX8t8lQKfUen6mfSZAaCRKmHU7HEA="},"y":{"dtype":"f8","bdata":"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="},"type":"scattergl"}],                        {"hovermode":"closest","plot_bgcolor":"#fff","title":{"text":"Residuals vs predicted Rings"},"xaxis":{"title":{"text":""}},"yaxis":{"title":{"text":"residuals (y-preds)"}},"template":{"data":{"scatter":[{"type":"scatter"}]}},"margin":{"t":40,"b":40,"l":40,"r":40}},                        {"responsive": true}                    )                };            </script>        </div>
+</div>
+        
+</div> 
+    
+    </div>
+  </div>
+</div>
+
+</div>
+        
+<div class="col">
+
+<div class="card h-100" >
+  <div class="card-header"><h3 class="card-title">Plot vs feature</h3><h6 class="card-subtitle">Are predictions and residuals correlated with features?</h6></div>
+  <div class="card-body">
+    <div class="w-100">
+    
+<div class="row" style="margin-top: 20px;">
+    
+<div class="col">
+<div>                        <script>window.PlotlyConfig = {MathJaxConfig: 'local'};</script>
+        <script charset="utf-8" src="https://cdn.plot.ly/plotly-3.5.0.min.js" integrity="sha256-fHbNLP+GlIXN+efbQec78UkemUz3NJp7UmfGxC1tNxs=" crossorigin="anonymous"></script>                <div id="6fb65a3f-74be-4a75-bab4-84df1e229b50" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("6fb65a3f-74be-4a75-bab4-84df1e229b50")) {                    Plotly.newPlot(                        "6fb65a3f-74be-4a75-bab4-84df1e229b50",                        [{"hoverinfo":"text","mode":"markers","name":"residuals (y-preds)","text":["Index: 866\u003cbr\u003eActual: 9.000\u003cbr\u003ePrediction: 10.783\u003cbr\u003eResidual: -1.783","Index: 1483\u003cbr\u003eActual: 8.000\u003cbr\u003ePrediction: 9.133\u003cbr\u003eResidual: -1.133","Index: 599\u003cbr\u003eActual: 16.000\u003cbr\u003ePrediction: 13.995\u003cbr\u003eResidual: 2.005","Index: 1702\u003cbr\u003eActual: 9.000\u003cbr\u003ePrediction: 10.711\u003cbr\u003eResidual: -1.711","Index: 670\u003cbr\u003eActual: 14.000\u003cbr\u003ePrediction: 12.439\u003cbr\u003eResidual: 1.561","Index: 2430\u003cbr\u003eActual: 11.000\u003cbr\u003ePrediction: 8.938\u003cbr\u003eResidual: 2.062","Index: 1590\u003cbr\u003eActual: 7.000\u003cbr\u003ePrediction: 8.504\u003cbr\u003eResidual: -1.504","Index: 949\u003cbr\u003eActual: 6.000\u003cbr\u003ePrediction: 8.569\u003cbr\u003eResidual: -2.569","Index: 4026\u003cbr\u003eActual: 7.000\u003cbr\u003ePrediction: 6.645\u003cbr\u003eResidual: 0.355","Index: 3668\u003cbr\u003eActual: 10.000\u003cbr\u003ePrediction: 10.494\u003cbr\u003eResidual: -0.494","Index: 351\u003cbr\u003eActual: 22.000\u003cbr\u003ePrediction: 12.235\u003cbr\u003eResidual: 9.765","Index: 175\u003cbr\u003eActual: 7.000\u003cbr\u003ePrediction: 7.121\u003cbr\u003eResidual: -0.121","Index: 807\u003cbr\u003eActual: 15.000\u003cbr\u003ePrediction: 12.106\u003cbr\u003eResidual: 2.894","Index: 393\u003cbr\u003eActual: 9.000\u003cbr\u003ePrediction: 7.592\u003cbr\u003eResidual: 1.408","Index: 2881\u003cbr\u003eActual: 8.000\u003cbr\u003ePrediction: 8.489\u003cbr\u003eResidual: -0.489","Index: 432\u003cbr\u003eActual: 18.000\u003cbr\u003ePrediction: 13.315\u003cbr\u003eResidual: 4.685","Index: 179\u003cbr\u003eActual: 11.000\u003cbr\u003ePrediction: 11.389\u003cbr\u003eResidual: -0.389","Index: 308\u003cbr\u003eActual: 14.000\u003cbr\u003ePrediction: 9.730\u003cbr\u003eResidual: 4.270","Index: 1979\u003cbr\u003eActual: 13.000\u003cbr\u003ePrediction: 12.543\u003cbr\u003eResidual: 0.457","Index: 2648\u003cbr\u003eActual: 9.000\u003cbr\u003ePrediction: 8.341\u003cbr\u003eResidual: 0.659","Index: 166\u003cbr\u003eActual: 20.000\u003cbr\u003ePrediction: 15.812\u003cbr\u003eResidual: 4.188","Index: 1419\u003cbr\u003eActual: 12.000\u003cbr\u003ePrediction: 10.535\u003cbr\u003eResidual: 1.465","Index: 1377\u003cbr\u003eActual: 12.000\u003cbr\u003ePrediction: 10.575\u003cbr\u003eResidual: 1.425","Index: 1688\u003cbr\u003eActual: 11.000\u003cbr\u003ePrediction: 10.514\u003cbr\u003eResidual: 0.486","Index: 1653\u003cbr\u003eActual: 10.000\u003cbr\u003ePrediction: 9.421\u003cbr\u003eResidual: 0.579","Index: 2283\u003cbr\u003eActual: 7.000\u003cbr\u003ePrediction: 7.757\u003cbr\u003eResidual: -0.757","Index: 4035\u003cbr\u003eActual: 11.000\u003cbr\u003ePrediction: 9.163\u003cbr\u003eResidual: 1.837","Index: 4059\u003cbr\u003eActual: 8.000\u003cbr\u003ePrediction: 7.846\u003cbr\u003eResidual: 0.154","Index: 1641\u003cbr\u003eActual: 9.000\u003cbr\u003ePrediction: 9.253\u003cbr\u003eResidual: -0.253","Index: 3728\u003cbr\u003eActual: 10.000\u003cbr\u003ePrediction: 11.285\u003cbr\u003eResidual: -1.285","Index: 4110\u003cbr\u003eActual: 9.000\u003cbr\u003ePrediction: 11.172\u003cbr\u003eResidual: -2.172","Index: 2792\u003cbr\u003eActual: 10.000\u003cbr\u003ePrediction: 10.651\u003cbr\u003eResidual: -0.651","Index: 1829\u003cbr\u003eActual: 6.000\u003cbr\u003ePrediction: 6.771\u003cbr\u003eResidual: -0.771","Index: 690\u003cbr\u003eActual: 10.000\u003cbr\u003ePrediction: 11.770\u003cbr\u003eResidual: -1.770","Index: 1578\u003cbr\u003eActual: 8.000\u003cbr\u003ePrediction: 9.191\u003cbr\u003eResidual: -1.191","Index: 990\u003cbr\u003eActual: 9.000\u003cbr\u003ePrediction: 9.473\u003cbr\u003eResidual: -0.473","Index: 3632\u003cbr\u003eActual: 5.000\u003cbr\u003ePrediction: 6.115\u003cbr\u003eResidual: -1.115","Index: 238\u003cbr\u003eActual: 3.000\u003cbr\u003ePrediction: 3.805\u003cbr\u003eResidual: -0.805","Index: 3186\u003cbr\u003eActual: 6.000\u003cbr\u003ePrediction: 9.179\u003cbr\u003eResidual: -3.179","Index: 907\u003cbr\u003eActual: 6.000\u003cbr\u003ePrediction: 7.178\u003cbr\u003eResidual: -1.178","Index: 1422\u003cbr\u003eActual: 12.000\u003cbr\u003ePrediction: 12.140\u003cbr\u003eResidual: -0.140","Index: 3148\u003cbr\u003eActual: 12.000\u003cbr\u003ePrediction: 15.721\u003cbr\u003eResidual: -3.721","Index: 3237\u003cbr\u003eActual: 18.000\u003cbr\u003ePrediction: 10.918\u003cbr\u003eResidual: 7.082","Index: 1117\u003cbr\u003eActual: 8.000\u003cbr\u003ePrediction: 8.747\u003cbr\u003eResidual: -0.747","Index: 3210\u003cbr\u003eActual: 12.000\u003cbr\u003ePrediction: 10.385\u003cbr\u003eResidual: 1.615","Index: 1421\u003cbr\u003eActual: 13.000\u003cbr\u003ePrediction: 10.950\u003cbr\u003eResidual: 2.050","Index: 3957\u003cbr\u003eActual: 10.000\u003cbr\u003ePrediction: 10.372\u003cbr\u003eResidual: -0.372","Index: 1338\u003cbr\u003eActual: 10.000\u003cbr\u003ePrediction: 9.330\u003cbr\u003eResidual: 0.670","Index: 734\u003cbr\u003eActual: 18.000\u003cbr\u003ePrediction: 12.854\u003cbr\u003eResidual: 5.146","Index: 149\u003cbr\u003eActual: 4.000\u003cbr\u003ePrediction: 4.723\u003cbr\u003eResidual: -0.723","Index: 3407\u003cbr\u003eActual: 6.000\u003cbr\u003ePrediction: 6.697\u003cbr\u003eResidual: -0.697","Index: 270\u003cbr\u003eActual: 22.000\u003cbr\u003ePrediction: 15.871\u003cbr\u003eResidual: 6.129","Index: 1862\u003cbr\u003eActual: 8.000\u003cbr\u003ePrediction: 8.400\u003cbr\u003eResidual: -0.400","Index: 465\u003cbr\u003eActual: 5.000\u003cbr\u003ePrediction: 4.189\u003cbr\u003eResidual: 0.811","Index: 2005\u003cbr\u003eActual: 7.000\u003cbr\u003ePrediction: 6.564\u003cbr\u003eResidual: 0.436","Index: 3658\u003cbr\u003eActual: 10.000\u003cbr\u003ePrediction: 10.547\u003cbr\u003eResidual: -0.547","Index: 505\u003cbr\u003eActual: 15.000\u003cbr\u003ePrediction: 10.035\u003cbr\u003eResidual: 4.965","Index: 2344\u003cbr\u003eActual: 21.000\u003cbr\u003ePrediction: 12.592\u003cbr\u003eResidual: 8.408","Index: 1912\u003cbr\u003eActual: 10.000\u003cbr\u003ePrediction: 9.700\u003cbr\u003eResidual: 0.300","Index: 3315\u003cbr\u003eActual: 9.000\u003cbr\u003ePrediction: 8.612\u003cbr\u003eResidual: 0.388","Index: 865\u003cbr\u003eActual: 10.000\u003cbr\u003ePrediction: 10.470\u003cbr\u003eResidual: -0.470","Index: 1736\u003cbr\u003eActual: 13.000\u003cbr\u003ePrediction: 13.397\u003cbr\u003eResidual: -0.397","Index: 1926\u003cbr\u003eActual: 11.000\u003cbr\u003ePrediction: 10.157\u003cbr\u003eResidual: 0.843","Index: 3409\u003cbr\u003eActual: 7.000\u003cbr\u003ePrediction: 7.014\u003cbr\u003eResidual: -0.014","Index: 2111\u003cbr\u003eActual: 9.000\u003cbr\u003ePrediction: 7.505\u003cbr\u003eResidual: 1.495","Index: 1730\u003cbr\u003eActual: 11.000\u003cbr\u003ePrediction: 10.543\u003cbr\u003eResidual: 0.457","Index: 1057\u003cbr\u003eActual: 4.000\u003cbr\u003ePrediction: 4.512\u003cbr\u003eResidual: -0.512","Index: 1432\u003cbr\u003eActual: 5.000\u003cbr\u003ePrediction: 6.781\u003cbr\u003eResidual: -1.781","Index: 1467\u003cbr\u003eActual: 7.000\u003cbr\u003ePrediction: 8.301\u003cbr\u003eResidual: -1.301","Index: 96\u003cbr\u003eActual: 9.000\u003cbr\u003ePrediction: 12.080\u003cbr\u003eResidual: -3.080","Index: 1721\u003cbr\u003eActual: 10.000\u003cbr\u003ePrediction: 10.841\u003cbr\u003eResidual: -0.841","Index: 196\u003cbr\u003eActual: 11.000\u003cbr\u003ePrediction: 12.538\u003cbr\u003eResidual: -1.538","Index: 2325\u003cbr\u003eActual: 10.000\u003cbr\u003ePrediction: 9.978\u003cbr\u003eResidual: 0.022","Index: 1769\u003cbr\u003eActual: 7.000\u003cbr\u003ePrediction: 8.331\u003cbr\u003eResidual: -1.331","Index: 3361\u003cbr\u003eActual: 9.000\u003cbr\u003ePrediction: 8.702\u003cbr\u003eResidual: 0.298","Index: 2615\u003cbr\u003eActual: 12.000\u003cbr\u003ePrediction: 10.964\u003cbr\u003eResidual: 1.036","Index: 314\u003cbr\u003eActual: 23.000\u003cbr\u003ePrediction: 13.420\u003cbr\u003eResidual: 9.580","Index: 2266\u003cbr\u003eActual: 14.000\u003cbr\u003ePrediction: 10.677\u003cbr\u003eResidual: 3.323","Index: 150\u003cbr\u003eActual: 15.000\u003cbr\u003ePrediction: 10.573\u003cbr\u003eResidual: 4.427","Index: 1114\u003cbr\u003eActual: 9.000\u003cbr\u003ePrediction: 11.058\u003cbr\u003eResidual: -2.058","Index: 3277\u003cbr\u003eActual: 15.000\u003cbr\u003ePrediction: 12.255\u003cbr\u003eResidual: 2.745","Index: 3282\u003cbr\u003eActual: 13.000\u003cbr\u003ePrediction: 11.607\u003cbr\u003eResidual: 1.393","Index: 4139\u003cbr\u003eActual: 10.000\u003cbr\u003ePrediction: 10.641\u003cbr\u003eResidual: -0.641","Index: 1094\u003cbr\u003eActual: 6.000\u003cbr\u003ePrediction: 8.630\u003cbr\u003eResidual: -2.630","Index: 1235\u003cbr\u003eActual: 7.000\u003cbr\u003ePrediction: 6.941\u003cbr\u003eResidual: 0.059","Index: 70\u003cbr\u003eActual: 13.000\u003cbr\u003ePrediction: 12.624\u003cbr\u003eResidual: 0.376","Index: 3811\u003cbr\u003eActual: 9.000\u003cbr\u003ePrediction: 10.309\u003cbr\u003eResidual: -1.309","Index: 534\u003cbr\u003eActual: 10.000\u003cbr\u003ePrediction: 9.410\u003cbr\u003eResidual: 0.590","Index: 33\u003cbr\u003eActual: 19.000\u003cbr\u003ePrediction: 11.004\u003cbr\u003eResidual: 7.996","Index: 3393\u003cbr\u003eActual: 10.000\u003cbr\u003ePrediction: 11.537\u003cbr\u003eResidual: -1.537","Index: 800\u003cbr\u003eActual: 10.000\u003cbr\u003ePrediction: 10.798\u003cbr\u003eResidual: -0.798","Index: 596\u003cbr\u003eActual: 9.000\u003cbr\u003ePrediction: 11.698\u003cbr\u003eResidual: -2.698","Index: 1509\u003cbr\u003eActual: 11.000\u003cbr\u003ePrediction: 10.297\u003cbr\u003eResidual: 0.703","Index: 4148\u003cbr\u003eActual: 11.000\u003cbr\u003ePrediction: 11.073\u003cbr\u003eResidual: -0.073","Index: 1962\u003cbr\u003eActual: 10.000\u003cbr\u003ePrediction: 11.383\u003cbr\u003eResidual: -1.383","Index: 2760\u003cbr\u003eActual: 10.000\u003cbr\u003ePrediction: 9.281\u003cbr\u003eResidual: 0.719","Index: 2509\u003cbr\u003eActual: 6.000\u003cbr\u003ePrediction: 6.930\u003cbr\u003eResidual: -0.930","Index: 2328\u003cbr\u003eActual: 15.000\u003cbr\u003ePrediction: 10.937\u003cbr\u003eResidual: 4.063","Index: 2519\u003cbr\u003eActual: 7.000\u003cbr\u003ePrediction: 11.245\u003cbr\u003eResidual: -4.245","Index: 1222\u003cbr\u003eActual: 7.000\u003cbr\u003ePrediction: 7.058\u003cbr\u003eResidual: -0.058"],"x":{"dtype":"f8","bdata":"80t1LH6Q4z+QQWsugzyhP+8ep+sU4OU\u002fLKoDpB0j8D9iE7sq8GvHv5R7iJCAk9m\u002fS9cOfhJ\u002f179C+g5nIkHgv9p56yOEx\u002fS\u002fVtGjsh1p1D86Do1DBGvLP0ontD+dGvO\u002f4WQ1siwDZL+LsuePt4byv4ueiHmQVeK\u002fdmLczLJo4j9l23EKd1fpP5zVJBJT9NS\u002fpObi9vYFAUC3iQtFGwjmvw+iRQxdnBFAoDkAghbq9T\u002fjxApqQn\u002fqPzCq2jsvTOU\u002fRQgieA9VuD+tL2\u002fDSKfqv8WT2Zx09tq\u002fKS2QoSnX5r\u002fqBZla9sqDv6Y4xJD3Grs\u002fgJ7VeFMU8D\u002f0N+2taIjoP8gQTZ9oQvS\u002fmKhW0elD1785oHLlT+DkvyF3Oy5XA7A\u002fHfvatJOv9r9suJqJVWz7vy9G1mN9f+m\u002fcO+sicmg9r8m+Kc3JhwBQKjDdFnRtwlA+HhDbedA4T+YqFbR6UPXv0JoKcXWy8Y\u002fjYXHfnEo\u002fz+s8mdfkfLEPw6NMe12y9C\u002fBdONHt3z1j\u002f6FBYtR536v\u002fkonqtcpfW\u002fwpWVfs\u002fjAUD52Pjp0Qnav61Dztlv2Pq\u002fPuGfPODB8r\u002flZFXtV7bBP\u002fh4Q23nQOE\u002fKH01Y7Ry8j8rAIovi5OIPxsFH3SeM\u002fS\u002fIlqr4VVG8j9A\u002fxmqI6D1PwkAXF9GpNQ\u002fAoM6LS8G8b+tL2\u002fDSKfqv+vdUCyWJ+0\u002fPKBJfWEJ+r\u002f5KJ6rXKX1v0L6DmciQeC\u002ft+z8k5zcsT\u002fflzwp2c7sP1m5HqkdC8y\u002fkN+10CA38L9CpTApjoDsvw7JTjDsXvG\u002fmt86mFWy7z8Z9sqgeGH5P2Guo8kNp+s\u002f80t1LH6Q4z+sB7GW+kTav2ITuyrwa8e\u002f+EsjXKHi3T9NT0kE\u002faXoP88VNEuVuea\u002ftqeuGk29878ZWvjgGAXQP+FkNbIsA2S\u002ft4kLRRsI5r9bgf7wks34P3Zi3MyyaOI\u002flHuIkICT2b\u002fmjudbKlu8v+8ep+sU4OU\u002f48QKakJ\u002f6j8Q8QxdOsHxP+aO51sqW7y\u002fAoM6LS8G8b\u002fhZDWyLANkv7w5PRuild+\u002fuJ1qW0I59r8="},"y":{"dtype":"f8","bdata":"ALZULSeF\u002fL\u002fIR+8+uiLyv4xWuKpBCQBA8KAJYZdf+78I5HsBR\u002fv4Pzhk1RKKfwBAkB1TG8AO+L9MSzeq9YwEwNA05OywudY\u002fANjqpDSX3791M5VEvYcjQABNVC4B976\u002fOPnS52knB0DUvupm24b2P4BUdlnyTN+\u002flqe861K9EkAgPDdGxN7Yv7JQ94vZFBFAANZjx6g73T9AaXfNshflPzx+6rS5wBBAWLfzSmZx9z9oX+0b48r2P6AT1+JFE98\u002fMPBe2JOF4j\u002fQw4RAaTjov1hO8PyOZf0\u002f4MRYK9iywz\u002fA52G2JDLQv7jyXvkokPS\u002fzFq8NGlgAcDgEyp0T9jkv6CP3F40q+i\u002f8MsufcdT\u002fL9Iu2paPg7zvwA1ggL1TN6\u002fKFTUkeTW8b+YhEZ+1MDpv+BSWAVFbwnAJDz4yArY8r\u002fAqXuLedzBvwxO531GxA3A2iiZTIdTHECwXHT3Pujnv8jgBKBJ1vk\u002f2JjXOs9lAEAALInVnszXvxCSzR9MdOU\u002feqbNTpiVFEBg7\u002fyHYSPnv7jHrxY1Sua\u002fhIxd5CiEGEDA18dI65TZv\u002fg+67xk8Ok\u002f4AodCOfr2z9wq8GLPIHhv+iRLJ+z2xNAaELTSBXRIECgi7gHmjjTPyCRVeCdzdg\u002fIEbFIMMM3r8Al7X9SmDZv3CY54VM\u002feo\u002fAFRuAtq+i7+kusGf5On3PwDG+8tnN90\u002fgNCmSXdi4L802Vuc2n78v7Bp+oMS0PS\u002fZAeBsqejCMCA1VZdeejqvzCrURCbm\u002fi\u002fAC7ktW2Wlj+4+BZtMUz1v2DIqiraGdM\u002fsCBP5vqS8D+1OMFRHCkjQDBrRMBDlQpASLaOriW1EUDUe1CP43UAwPCLmDtn9QVAgIlLDPhH9j9QWHSr2oXkv0y\u002fjn\u002fNCgXAgChYwOIBrj\u002fA8lEZRhLYP8gXUmiY8vS\u002fIJrxSWPf4j8qLp6h6\u002fsfQODnJelulvi\u002fEIvebZKL6b+kbWIdQJUFwKBfp242geY\u002fAPjCUAzAsr+IPbA2MiH2vwBlEHG9Aec\u002fCKEvKlXF7b84kIvRGkAQQE6p9fxM+xDAADQSJcy6rb8="},"type":"scattergl"},{"hoverinfo":"none","mode":"lines","name":"num__Shell weight","x":{"dtype":"f8","bdata":"80t1LH6Q4z+QQWsugzyhP+8ep+sU4OU\u002fLKoDpB0j8D9iE7sq8GvHv5R7iJCAk9m\u002fS9cOfhJ\u002f179C+g5nIkHgv9p56yOEx\u002fS\u002fVtGjsh1p1D86Do1DBGvLP0ontD+dGvO\u002f4WQ1siwDZL+LsuePt4byv4ueiHmQVeK\u002fdmLczLJo4j9l23EKd1fpP5zVJBJT9NS\u002fpObi9vYFAUC3iQtFGwjmvw+iRQxdnBFAoDkAghbq9T\u002fjxApqQn\u002fqPzCq2jsvTOU\u002fRQgieA9VuD+tL2\u002fDSKfqv8WT2Zx09tq\u002fKS2QoSnX5r\u002fqBZla9sqDv6Y4xJD3Grs\u002fgJ7VeFMU8D\u002f0N+2taIjoP8gQTZ9oQvS\u002fmKhW0elD1785oHLlT+DkvyF3Oy5XA7A\u002fHfvatJOv9r9suJqJVWz7vy9G1mN9f+m\u002fcO+sicmg9r8m+Kc3JhwBQKjDdFnRtwlA+HhDbedA4T+YqFbR6UPXv0JoKcXWy8Y\u002fjYXHfnEo\u002fz+s8mdfkfLEPw6NMe12y9C\u002fBdONHt3z1j\u002f6FBYtR536v\u002fkonqtcpfW\u002fwpWVfs\u002fjAUD52Pjp0Qnav61Dztlv2Pq\u002fPuGfPODB8r\u002flZFXtV7bBP\u002fh4Q23nQOE\u002fKH01Y7Ry8j8rAIovi5OIPxsFH3SeM\u002fS\u002fIlqr4VVG8j9A\u002fxmqI6D1PwkAXF9GpNQ\u002fAoM6LS8G8b+tL2\u002fDSKfqv+vdUCyWJ+0\u002fPKBJfWEJ+r\u002f5KJ6rXKX1v0L6DmciQeC\u002ft+z8k5zcsT\u002fflzwp2c7sP1m5HqkdC8y\u002fkN+10CA38L9CpTApjoDsvw7JTjDsXvG\u002fmt86mFWy7z8Z9sqgeGH5P2Guo8kNp+s\u002f80t1LH6Q4z+sB7GW+kTav2ITuyrwa8e\u002f+EsjXKHi3T9NT0kE\u002faXoP88VNEuVuea\u002ftqeuGk29878ZWvjgGAXQP+FkNbIsA2S\u002ft4kLRRsI5r9bgf7wks34P3Zi3MyyaOI\u002flHuIkICT2b\u002fmjudbKlu8v+8ep+sU4OU\u002f48QKakJ\u002f6j8Q8QxdOsHxP+aO51sqW7y\u002fAoM6LS8G8b\u002fhZDWyLANkv7w5PRuild+\u002fuJ1qW0I59r8="},"y":{"dtype":"f8","bdata":"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="},"type":"scattergl"}],                        {"hovermode":"closest","plot_bgcolor":"#fff","title":{"text":"Residuals vs num__Shell weight"},"xaxis":{"title":{"text":"num__Shell weight value"}},"yaxis":{"title":{"text":"residuals (y-preds)"},"range":[-4.245410873884181,9.765115874493612]},"template":{"data":{"scatter":[{"type":"scatter"}]}},"margin":{"t":40,"b":40,"l":40,"r":40}},                        {"responsive": true}                    )                };            </script>        </div>
+</div>
+        
+</div> 
+    
+    </div>
+  </div>
+</div>
+
+</div>
+        
+</div> 
+    
+</div>
+        
+</div> 
+    
+    </div>
+</div>
+    
+</div>
+
+<div class="tab-pane " id="myTab2"
+     role="tabpanel" aria-labelledby="myTab2-tab"> <div><H1>Individual Predictions</H1></div>
+<div>
+    <div>
+    
+<div class="row" style="margin-top: 20px;">
+    
+<div class="col">
+
+<div class="row row-cols-2 g-4" style="margin-top: 20px;">
+    
+<div class="col">
+
+<div class="card h-100" >
+  <div class="card-header"><h3 class="card-title">Select Index</h3></div>
+  <div class="card-body">
+    <div class="w-100">
+    
+<div class="row" style="margin-top: 20px;">
+    
+<div class="col">
+Selected index: <b>None</b>
+</div>
+        
+</div> 
+    
+    </div>
+  </div>
+</div>
+
+</div>
+        
+<div class="col">
+
+<div class="card h-100" >
+  <div class="card-header"><h3 class="card-title">Prediction</h3></div>
+  <div class="card-body">
+    <div class="w-100">
+    
+<div class="row" style="margin-top: 20px;">
+    
+<div class="col">
+no index selected
+</div>
+        
+</div> 
+    
+    </div>
+  </div>
+</div>
+
+</div>
+        
+</div> 
+    
+</div>
+        
+</div> 
+        </div><div>
+<div class="row" style="margin-top: 20px;">
+    
+<div class="col">
+
+<div class="row row-cols-2 g-4" style="margin-top: 20px;">
+    
+<div class="col">
+
+<div class="card h-100" >
+  <div class="card-header"><h3 class="card-title">Contributions Plot</h3><h6 class="card-subtitle">How has each feature contributed to the prediction?</h6></div>
+  <div class="card-body">
+    <div class="w-100">
+    
+<div class="row" style="margin-top: 20px;">
+    
+<div class="col">
+<div>no index selected</div>
+</div>
+        
+</div> 
+    
+    </div>
+  </div>
+</div>
+
+</div>
+        
+<div class="col">
+
+<div class="card h-100" >
+  <div class="card-header"><h3 class="card-title">Partial Dependence Plot</h3></div>
+  <div class="card-body">
+    <div class="w-100">
+    
+<div class="row" style="margin-top: 20px;">
+    
+<div class="col">
+<div>                        <script>window.PlotlyConfig = {MathJaxConfig: 'local'};</script>
+        <script charset="utf-8" src="https://cdn.plot.ly/plotly-3.5.0.min.js" integrity="sha256-fHbNLP+GlIXN+efbQec78UkemUz3NJp7UmfGxC1tNxs=" crossorigin="anonymous"></script>                <div id="9a4fa97f-0e35-4ec4-9026-3724c1a50772" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("9a4fa97f-0e35-4ec4-9026-3724c1a50772")) {                    Plotly.newPlot(                        "9a4fa97f-0e35-4ec4-9026-3724c1a50772",                        [{"line":{"color":"grey","width":4},"mode":"lines+markers","name":"average prediction \u003cbr\u003efor different values of \u003cbr\u003enum__Shell weight","x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":{"dtype":"f8","bdata":"SOF6FK7HIECamZmZmRkhQKRwPQrXoyFA7FG4HoVrIkDXo3A9CtciQJqZmZmZmSNACtejcD2KJEA9CtejcD0lQFyPwvUoXCZAKVyPwvUoLkA="},"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[10.917738847914539,10.811493678549164,10.521276701904318,10.45863143251376,10.40675163590188,10.434452599985413,10.471950880607476,10.517733154832971,10.820991253282253,16.53370864421412],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[9.264649909910045,9.367786703918279,9.432113571084127,9.505608319541498,9.434340138439541,9.657657811628473,10.044916522164566,10.452508264781269,11.143542558391266,16.889616363502654],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[9.001951419430235,9.049934115087778,9.1094427544587,9.325664826622843,9.512569239984568,9.447818220364475,9.907880988328065,11.176364086325972,11.78275215212431,17.19152439243563],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[9.03558431289499,9.807808430523494,11.097422181801813,11.668985566661085,12.255174192816874,12.757070063371655,13.028912787147693,13.018849284437252,12.784807336664214,15.612674471761945],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[10.329626720600913,10.231515753661888,10.040373016103507,10.218463718620324,10.361585682620243,10.57011019893594,11.133336992696199,11.633166605369992,12.317499815175564,16.842931839802883],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[8.800081053988386,8.18211831606484,8.529665889645297,8.924770991024122,9.258614988860637,10.515807498326417,10.839143251652931,10.833146839465297,11.371011670879518,15.874860868799141],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[8.515001641677799,8.751214402098775,8.510300980718965,8.804695191707362,8.7645365836115,9.521898228526835,10.232516461477143,12.692212767607066,14.898854681145812,17.29850270326416],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[10.809309671162561,10.934959896975046,10.933709179184484,10.84019661718055,10.749044385223225,10.84715608003053,10.743444151424992,11.023152736617012,11.303134107000844,16.988654973009606],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[6.8591209103848705,6.99217841879424,7.548983049235321,7.1907985456996535,7.096576935276636,6.935831922069781,7.161114531705447,7.216706443472424,7.385521675445149,7.853814009591555],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[8.92964513350264,9.451258311352419,9.40294523247598,9.75553272082187,9.91434482247013,10.057505915060128,10.367003760480525,10.269276657222203,10.469528944017926,17.28404197466922],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[6.2426518434132126,6.558165900870069,7.513582360024512,7.9830506825877885,7.954464941661602,8.015586720640464,8.624391322616066,8.961227941420374,8.967355820308311,11.537575581496295],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[6.7071604610310445,7.165059836843804,7.36298583693159,7.154923858987242,6.886722161644377,6.7777052028112905,6.822967920840169,6.835947462469611,7.071281105137834,7.459745051368289],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[8.27060828765465,8.612450152324284,8.31613030768022,8.314266847698807,8.313484140733358,8.468956698537298,7.920787891113857,7.823034681472527,7.816017181376582,8.888170459042616],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[5.826341526858767,6.16929598942149,6.632421105562292,6.788469725427904,6.710749726129515,6.548859282193842,6.316921787760535,6.368662507041176,6.316552348253507,7.384521114701128],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[7.750018443278684,7.996830462967464,8.133347736215654,8.355436564618044,8.971978559838586,9.60709178683092,10.385405832806562,10.714443836766508,11.300241367654465,16.745620446598704],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[7.998157708126595,7.857741654529559,7.984163693492648,8.499845587074319,8.909124976760214,9.926649152549246,10.501752029149403,10.785773206703269,10.996588703035076,15.886393906358203],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[4.467462979276936,4.664314439747626,4.953638173251748,4.99207587866662,5.094603416538983,5.216944541533123,5.3432763651403326,5.4530270685501865,5.490658257768347,6.434073474299532],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[10.944518890581264,11.016938289225488,10.860180734565398,10.737082449117445,10.710746368210971,10.442570160014492,10.549786605423142,10.577088304071612,10.69208826430421,15.53155731253799],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[6.448920732109036,6.933635300549749,7.376460104074767,7.546917947274549,7.387527631795994,7.544774522110415,7.4156425902306795,7.573023968104343,7.571790960419451,8.37493837719046],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[8.657970859089783,9.285707415302879,10.642401477958234,11.779084935849488,12.618480544318258,13.044779823879617,12.053678552509398,12.090173499410916,12.749492547760667,17.241970521584012],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[8.802368449111547,8.946933745368057,8.909010923420366,9.369229860772478,9.805746615304608,10.999415733386924,12.189576198354807,13.863402261032062,14.739024228608136,17.38554171274622],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[11.028274536582028,11.014022681964732,11.11847833355115,10.998209365846284,10.770530188351536,10.58881885589427,10.728065203740572,11.168481856425249,11.032185117401024,15.81179158514755],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[9.352131700652864,9.397436829474763,9.538067496417487,10.08789423813069,9.78712847228787,10.03520978562008,10.601695396951929,11.691003501012478,12.577447275024705,16.79747256308353],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[7.003365641575058,7.176896361467914,7.756886125576893,9.44297363512328,9.852593448935767,9.409205639109638,9.736783290487493,9.949779689977857,9.872087413479246,16.330363790114784],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[8.861767826988356,9.015151934029236,9.016673414940275,9.207171853831555,9.303960486641229,9.496836650555963,9.886250090614848,10.546296490763803,11.522372353522847,17.206765322265667],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[10.530807848107216,10.52929687085216,10.571569065430994,10.712434923493943,10.985301231857328,10.835760959386096,10.61081661528336,10.719791401347834,10.94205408214931,16.5776383072179],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[9.014177394732805,9.161094079196026,9.26423741706646,9.51102957229011,9.70958152118879,9.835151043008233,10.29044221677264,10.417620412278794,11.724098039972782,17.267549222133034],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[9.211554857494505,9.170428028381792,9.460605230236272,9.487198845952072,9.669488170370164,9.67245043749712,9.640648745643702,10.285760786865982,10.59162575878312,16.61758109514257],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[8.719084364142319,8.78768243657233,9.16050088795131,9.026707701006199,9.190831648034484,9.465032249688193,10.590982175602289,11.280431512386064,12.718207022060326,17.051887221701385],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[6.54694046273728,7.102412171058192,7.696790640076883,7.6320210363034615,7.338432653580964,7.452320243492038,7.7701225439700545,7.7883848455707625,8.25058160401639,8.397113840956234],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[7.642703903534054,7.694226042263366,7.979399649036453,8.39782667263382,8.705672085568095,9.077527497054794,9.463335734436367,10.212157931442153,10.20112961151823,16.54476923463248],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[9.405130144073734,9.645487644432984,9.605117644406137,9.573620342244087,9.620944320973386,9.707940521486945,10.6865193734554,11.484634645696666,12.781567565043888,16.866963577304517],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[8.283333357565143,8.37678580247849,8.438287301354938,8.665048525166803,9.161510533711951,10.00128404089312,10.214617671927305,10.215149362031191,11.77251139588693,16.713556484261247],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[7.897082400981917,8.185741712057771,8.473023384850755,9.310825323430329,10.270548437243653,11.558961150722709,12.926792646129647,13.439868842208284,13.278101142878683,16.872630186533012],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[9.505806071579345,9.938540985630285,10.374686693815912,11.539534701124468,12.179403060235153,12.607818136644157,13.69904665697626,14.327326724072002,14.562182841105905,17.276924737862785],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[9.610131463087592,9.651519932193166,9.69514690402328,10.052505747917165,10.007467638794667,9.965998724569465,10.171221441740242,10.564037148632746,11.864139908181285,16.917821831764726],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[8.406433800711046,8.757320139300647,9.391951574647667,10.23553428843047,10.918883379345543,12.07990970093026,13.578730209401972,13.800507691239398,14.38123902452335,16.450873898101797],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[8.343942428520313,8.395652901952188,8.312372277185021,9.207610730939281,9.116713478113933,10.498456013513795,10.38289284122218,10.112773135673667,11.119485472100036,16.708000647537684],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[6.502931923176979,6.658537130947634,7.449629502002172,7.391010588576953,7.391611957960506,7.400807547160019,7.2929364997667445,7.254191232120914,7.541866348383526,7.878853401998402],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[8.601167177986367,8.343521814787803,8.47796009982102,9.162705432852,9.403449089095448,10.777886395436811,11.205872878486016,11.38266410142817,11.716096339072314,16.743337008869577],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[7.964895712567087,8.321980580339739,9.060389694724297,11.040283303604301,12.044423779831376,11.855573394697137,10.962736995900629,12.110802589440379,12.306104026338392,16.360307331793372],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[9.268389200318385,9.331362519923763,9.698169129398016,10.122637435579431,10.424346292423541,11.60576089122349,12.982310116504687,13.282909064226992,14.602320814365983,17.30842175435407],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[10.217007327455589,10.213642571957866,10.301763352286772,10.202411950140759,10.299753793147206,10.258105829662579,10.456876999093593,10.560972815726462,10.527307290587096,15.792588226222508],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[9.448584633651972,9.639392453398969,9.725708143966695,9.707232517859984,9.617878562939207,10.153458214257993,10.522103493670436,10.890637071608582,12.406254927301358,16.680108329019298],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[7.892907036735396,7.619726378013121,8.10471213250227,8.858516996143546,8.788375183648844,9.653893288113942,10.492833756974449,10.827975495727914,10.942957743763072,16.745408548224482],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[8.873308539272513,9.12286455879629,9.820488036678437,11.518166703991767,12.554322775312142,12.769881759774494,13.634628238818454,13.469857298428062,13.825020142968016,15.684116531520505],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[7.638372981836788,7.628181254979739,7.793786284416866,9.45455946382545,9.243734904717414,9.988865970830673,10.589943263371989,10.537225692786084,10.592937955232646,15.868767229384643],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[10.143237499334923,10.152896495167344,10.778015779111259,11.295461115570546,11.863997545480844,12.306293324740787,12.77124392615597,12.731126842138247,12.788372181750484,16.80655809568934],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[6.496856651023012,6.607864691608973,7.213369334346642,7.837385997729859,7.919215441413539,8.255418507440352,8.599415526315116,8.79124134791391,8.242543737487775,13.170595539811266],"type":"scatter"},{"hoverinfo":"skip","line":{"color":"grey"},"mode":"lines","opacity":0.1,"showlegend":false,"x":{"dtype":"f8","bdata":"bLiaiVVs+78bBR90njP0v60vb8NIp+q\u002fzpPZnHT22r9iE7sq8GvHv7fs\u002fJOc3LE\u002f3EsjXKHi3T9NT0kE\u002faXoPyJaq+FVRvI\u002fD6JFDF2cEUA="},"y":[8.684555195588704,9.455737382706863,9.95646612037907,9.865316339887432,9.935033888423883,10.29892268155524,10.442503135875535,10.700662782604615,10.187998699366027,15.029774963969848],"type":"scatter"}],                        {"plot_bgcolor":"#fff","title":{"text":"pdp plot for num__Shell weight"},"xaxis":{"title":{"text":"num__Shell weight"}},"yaxis":{"title":{"text":"Predicted Rings"}},"template":{"data":{"scatter":[{"type":"scatter"}]}},"showlegend":false,"margin":{"t":40,"b":40,"l":40,"r":40}},                        {"responsive": true}                    )                };            </script>        </div>
+</div>
+        
+</div> 
+    
+    </div>
+  </div>
+</div>
+
+</div>
+        
+</div> 
+    
+</div>
+        
+</div> 
+        </div><div>
+<div class="row" style="margin-top: 20px;">
+    
+<div class="col">
+
+<div class="row row-cols-1 g-4" style="margin-top: 20px;">
+    
+<div class="col">
+
+<div class="card h-100" >
+  <div class="card-header"><h3 class="card-title">Contributions Table</h3><h6 class="card-subtitle">How has each feature contributed to the prediction?</h6></div>
+  <div class="card-body">
+    <div class="w-100">
+    
+<div class="row" style="margin-top: 20px;">
+    
+<div class="col">
+<div>no index selected</div>
+</div>
+        
+</div> 
+    
+    </div>
+  </div>
+</div>
+
+</div>
+        
+</div> 
+    
+</div>
+        
+</div> 
+    
+    </div>
+</div>
+    
+</div>
+
+<div class="tab-pane " id="myTab3"
+     role="tabpanel" aria-labelledby="myTab3-tab"> <div><div><H1>What if...</H1></div>
+<div>
+    <div>
+    
+<div class="row" style="margin-top: 20px;">
+    
+<div class="col">
+
+<div class="row row-cols-2 g-4" style="margin-top: 20px;">
+    
+<div class="col">
+
+<div class="card h-100" >
+  <div class="card-header"><h3 class="card-title">Select Index</h3></div>
+  <div class="card-body">
+    <div class="w-100">
+    
+<div class="row" style="margin-top: 20px;">
+    
+<div class="col">
+Selected index: <b>None</b>
+</div>
+        
+</div> 
+    
+    </div>
+  </div>
+</div>
+
+</div>
+        
+<div class="col">
+
+<div class="card h-100" >
+  <div class="card-header"><h3 class="card-title">Prediction</h3></div>
+  <div class="card-body">
+    <div class="w-100">
+    
+<div class="row" style="margin-top: 20px;">
+    
+<div class="col">
+<div>input data incorrect</div>
+</div>
+        
+</div> 
+    
+    </div>
+  </div>
+</div>
+
+</div>
+        
+</div> 
+    
+</div>
+        
+</div> 
+        </div><div>
+<div class="row" style="margin-top: 20px;">
+    
+<div class="col">
+
+<div class="row row-cols-1 g-4" style="margin-top: 20px;">
+    
+<div class="col">
+
+<div class="card h-100" >
+  <div class="card-header"><h3 class="card-title">Feature Input</h3><h6 class="card-subtitle">Adjust the feature values to change the prediction</h6></div>
+  <div class="card-body">
+    <div class="w-100">
+    
+<div class="row" style="margin-top: 20px;">
+    
+<div class="col">
+Selected: <b>None</b>
+<div class="row" style="margin-top: 20px;">
+    
+<div class="col">
+
+<div style="display:flex;flex-direction:column;">
+    <label for="num__Shell weight">num__Shell weight</label>
+    <input id="num__Shell weight" type="text" value="None" name="num__Shell weight" disabled>
+</div>
+    
+<div style="display:flex;flex-direction:column;">
+    <label for="num__Diameter">num__Diameter</label>
+    <input id="num__Diameter" type="text" value="None" name="num__Diameter" disabled>
+</div>
+    
+<div style="display:flex;flex-direction:column;">
+    <label for="cat__Sex_M">cat__Sex_M</label>
+    <input id="cat__Sex_M" type="text" value="None" name="cat__Sex_M" disabled>
+</div>
+    
+</div>
+        
+<div class="col">
+
+<div style="display:flex;flex-direction:column;">
+    <label for="num__Shucked weight">num__Shucked weight</label>
+    <input id="num__Shucked weight" type="text" value="None" name="num__Shucked weight" disabled>
+</div>
+    
+<div style="display:flex;flex-direction:column;">
+    <label for="num__Length">num__Length</label>
+    <input id="num__Length" type="text" value="None" name="num__Length" disabled>
+</div>
+    
+<div style="display:flex;flex-direction:column;">
+    <label for="cat__Sex_F">cat__Sex_F</label>
+    <input id="cat__Sex_F" type="text" value="None" name="cat__Sex_F" disabled>
+</div>
+    
+</div>
+        
+<div class="col">
+
+<div style="display:flex;flex-direction:column;">
+    <label for="num__Height">num__Height</label>
+    <input id="num__Height" type="text" value="None" name="num__Height" disabled>
+</div>
+    
+<div style="display:flex;flex-direction:column;">
+    <label for="cat__Sex_I">cat__Sex_I</label>
+    <input id="cat__Sex_I" type="text" value="None" name="cat__Sex_I" disabled>
+</div>
+    
+</div>
+        
+<div class="col">
+
+<div style="display:flex;flex-direction:column;">
+    <label for="num__Whole weight">num__Whole weight</label>
+    <input id="num__Whole weight" type="text" value="None" name="num__Whole weight" disabled>
+</div>
+    
+<div style="display:flex;flex-direction:column;">
+    <label for="num__Viscera weight">num__Viscera weight</label>
+    <input id="num__Viscera weight" type="text" value="None" name="num__Viscera weight" disabled>
+</div>
+    
+</div>
+        
+</div> 
+    
+</div>
+        
+</div> 
+    
+    </div>
+  </div>
+</div>
+
+</div>
+        
+</div> 
+    
+</div>
+        
+</div> 
+        </div><div>
+<div class="row" style="margin-top: 20px;">
+    
+<div class="col">
+
+<div class="row row-cols-2 g-4" style="margin-top: 20px;">
+    
+<div class="col">
+
+<div class="card h-100" >
+  <div class="card-header"><h3 class="card-title">Contributions Plot</h3><h6 class="card-subtitle">How has each feature contributed to the prediction?</h6></div>
+  <div class="card-body">
+    <div class="w-100">
+    
+<div class="row" style="margin-top: 20px;">
+    
+<div class="col">
+<div>input data incorrect</div>
+</div>
+        
+</div> 
+    
+    </div>
+  </div>
+</div>
+
+</div>
+        
+<div class="col">
+
+<div class="card h-100" >
+  <div class="card-header"><h3 class="card-title">Partial Dependence Plot</h3></div>
+  <div class="card-body">
+    <div class="w-100">
+    
+<div class="row" style="margin-top: 20px;">
+    
+<div class="col">
+<div>input data incorrect</div>
+</div>
+        
+</div> 
+    
+    </div>
+  </div>
+</div>
+
+</div>
+        
+</div> 
+    
+</div>
+        
+</div> 
+        </div><div>
+<div class="row" style="margin-top: 20px;">
+    
+<div class="col">
+
+<div class="row row-cols-1 g-4" style="margin-top: 20px;">
+    
+<div class="col">
+
+<div class="card h-100" >
+  <div class="card-header"><h3 class="card-title">Contributions Table</h3><h6 class="card-subtitle">How has each feature contributed to the prediction?</h6></div>
+  <div class="card-body">
+    <div class="w-100">
+    
+<div class="row" style="margin-top: 20px;">
+    
+<div class="col">
+<div>input data incorrect</div>
+</div>
+        
+</div> 
+    
+    </div>
+  </div>
+</div>
+
+</div>
+        
+</div> 
+    
+</div>
+        
+</div> 
+    
+    </div>
+</div>
+    </div>
+</div>
+
+<div class="tab-pane " id="myTab4"
+     role="tabpanel" aria-labelledby="myTab4-tab"> <div><H1>Feature Dependence</H1></div>
+<div>
+    <div>
+    
+<div class="row" style="margin-top: 20px;">
+    
+<div class="col">
+
+<div class="row row-cols-2 g-4" style="margin-top: 20px;">
+    
+<div class="col">
+
+<div class="card h-100" >
+  <div class="card-header"><h3 class="card-title">Shap Summary</h3><h6 class="card-subtitle">Ordering features by shap value</h6></div>
+  <div class="card-body">
+    <div class="w-100">
+    
+<div class="row" style="margin-top: 20px;">
+    
+<div class="col">
+<div>                        <script>window.PlotlyConfig = {MathJaxConfig: 'local'};</script>
+        <script charset="utf-8" src="https://cdn.plot.ly/plotly-3.5.0.min.js" integrity="sha256-fHbNLP+GlIXN+efbQec78UkemUz3NJp7UmfGxC1tNxs=" crossorigin="anonymous"></script>                <div id="e6dd4c0e-1b1d-4ef1-8bce-e18249e2f90f" class="plotly-graph-div" style="height:400px; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("e6dd4c0e-1b1d-4ef1-8bce-e18249e2f90f")) {                    Plotly.newPlot(                        "e6dd4c0e-1b1d-4ef1-8bce-e18249e2f90f",                        [{"hoverinfo":"text","orientation":"h","x":{"dtype":"f8","bdata":"p+40Ehm7sD9mWUEkyoq1Pxj9NJN4M8Q\u002f\u002f2Hj1A\u002f3xT\u002fY94LmORvJP4TegKhN+8o\u002fi7ZJXRSm0T8OOwBzPmDgPwXfe2Kty+U\u002feF2rU8ui8D8="},"y":["10. cat__Sex_F","9. cat__Sex_M","8. num__Viscera weight","7. cat__Sex_I","6. num__Length","5. num__Diameter","4. num__Whole weight","3. num__Height","2. num__Shucked weight","1. num__Shell weight"],"type":"bar"}],                        {"plot_bgcolor":"#fff","showlegend":false,"title":{"text":"Average impact on predicted Rings\u003cbr\u003e(mean absolute SHAP value)"},"template":{"data":{"scatter":[{"type":"scatter"}]}},"yaxis":{"automargin":true},"xaxis":{"automargin":true,"title":{"text":""}},"height":400,"margin":{"b":40,"l":133,"pad":4,"r":40,"t":40}},                        {"responsive": true}                    )                };            </script>        </div>
+</div>
+        
+</div> 
+    
+    </div>
+  </div>
+</div>
+
+</div>
+        
+<div class="col">
+
+<div class="card h-100" >
+  <div class="card-header"><h3 class="card-title">Shap Dependence</h3><h6 class="card-subtitle">Relationship between feature value and SHAP value</h6></div>
+  <div class="card-body">
+    <div class="w-100">
+    
+<div class="row" style="margin-top: 20px;">
+    
+<div class="col">
+<div>                        <script>window.PlotlyConfig = {MathJaxConfig: 'local'};</script>
+        <script charset="utf-8" src="https://cdn.plot.ly/plotly-3.5.0.min.js" integrity="sha256-fHbNLP+GlIXN+efbQec78UkemUz3NJp7UmfGxC1tNxs=" crossorigin="anonymous"></script>                <div id="4fec61eb-bc2c-4763-8b17-d862f2e41389" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("4fec61eb-bc2c-4763-8b17-d862f2e41389")) {                    Plotly.newPlot(                        "4fec61eb-bc2c-4763-8b17-d862f2e41389",                        [{"hoverinfo":"text","marker":{"color":{"dtype":"f8","bdata":"TLMhhWHf0D+bCjJ34nO8Pzl6iPmabNC\u002fmu+lrMtM6T8Fwm7yMULiv1b4gy7Sguq\u002f9WzZDtMv4r+MwLu2P\u002fPHv\u002fY4V\u002f0jyfO\u002fOvz2aW4s1D9v2rteqg\u002fBv1yILIxLXfW\u002f4rWu89985b+fPhdSW0fyvzFlCFGEBda\u002fMDPNnP02t7+RaIcEBii6Pwx1WWO0COC\u002f\u002fdJyL\u002f5x9j9cAjPEDJzZv7e68jFa5\u002fw\u002fDkNZxtByBUBxMPs898DuP15fe414ROI\u002f\u002f4Uh36bt3D\u002fND8TWkkTkvyEbRIABQeG\u002f\u002fXaIpA1J0b8v6Jg++fnFPw\u002fA3OcOlbk\u002fejQ752et7T\u002ft+iVWOknmP0biQW\u002f+JPS\u002fVO2yG\u002fY037+FCITXlDTmv4uaEMlsOuk\u002fVoYMNxPn9b9NIleqRtD5v8RtGWS2+OG\u002fiDaX\u002fXlu9L+KmR5\u002fvSQFQIV9PaEte\u002fY\u002fFQF3acLh0j\u002fVCDNuJ+PXv\u002fLZ3I95sbI\u002fEPQj4hrDA0DgByaqb9fiP3remD9Rj8g\u002f9WEI\u002fPbh1r8iJbdUYg\u002f5v86MDOEtLvS\u002flOX2FpEz2j9gDQTX6Onkv3TOocY8a\u002fm\u002f0e1D2kZP7b+O5T00BSOOP\u002fxg+zc\u002f1uE\u002fRnwh4P6C3z8cwZqFcFGmv7g1V6iWpfS\u002fyeTygoe18T+w9yUBrSXnPwiboYe9VNc\u002foO\u002fhbaWX8L9gDQTX6Onkv6Q4qGaRGvI\u002fPn6M4jEO+L934QEaG1z0vxzK7kYTG+C\u002fYVOI\u002ffrB2r9SQIgQAQ\u002fwP1IPMxhCKta\u002fVJdMNblh8b+Zrm704Wznv0NCt1FaT\u002fG\u002fZNMS2m9W9j97UEz46XXUPw8ye+e9Uu4\u002fhfL2asbB1j8J97Ianp\u002fcv9JgGRCBauW\u002fB8uYQQG6zT9P+aWrc7fmPxO1bp78s+W\u002fdEF3\u002fHaG8b+n+DLFZDHcv66xodqaTdE\u002fRLQuSRnr5b\u002fyq45S8T4AQPgcdNfQjJo\u002f3fGDhLc77L+Q8LJwg1jevxOUEB9S8+o\u002feQYowYJz\u002fz\u002fLlb2e0QXwP9zMXd1PJNG\u002fqKFuoKze6r\u002fUEs1KeNO\u002fv+P7MhryVNu\u002f2pBMi54a878="},"colorbar":{"title":{"text":"num__Shucked weight"}},"colorscale":[[0.0,"rgb(0,0,255)"],[1.0,"rgb(255,0,0)"]],"opacity":0.6,"showscale":true,"size":7},"mode":"markers","text":["None=866\u003cbr\u003enum__Shell weight=0.6113882892917658\u003cbr\u003enum__Shucked weight=0.26363409043442654\u003cbr\u003eSHAP=0.485","None=1483\u003cbr\u003enum__Shell weight=0.03366479817998702\u003cbr\u003enum__Shucked weight=0.11114325914426575\u003cbr\u003eSHAP=-0.609","None=599\u003cbr\u003enum__Shell weight=0.6836037256807382\u003cbr\u003enum__Shucked weight=-0.2566287457320047\u003cbr\u003eSHAP=0.717","None=1702\u003cbr\u003enum__Shell weight=1.0085731894311136\u003cbr\u003enum__Shucked weight=0.7906244632754238\u003cbr\u003eSHAP=0.892","None=670\u003cbr\u003enum__Shell weight=-0.18298151098693\u003cbr\u003enum__Shucked weight=-0.5705804572117478\u003cbr\u003eSHAP=-0.558","None=2430\u003cbr\u003enum__Shell weight=-0.399627820153847\u003cbr\u003enum__Shucked weight=-0.8284693630701081\u003cbr\u003eSHAP=-1.008","None=1590\u003cbr\u003enum__Shell weight=-0.36713087377880943\u003cbr\u003enum__Shucked weight=-0.5683379449868925\u003cbr\u003eSHAP=-0.983","None=949\u003cbr\u003enum__Shell weight=-0.5079509747373054\u003cbr\u003enum__Shucked weight=-0.18711086676149014\u003cbr\u003eSHAP=-1.446","None=4026\u003cbr\u003enum__Shell weight=-1.2987100031965526\u003cbr\u003enum__Shucked weight=-1.2366065879937742\u003cbr\u003eSHAP=-1.340","None=3668\u003cbr\u003enum__Shell weight=0.3189157719164276\u003cbr\u003enum__Shucked weight=0.31521187160609865\u003cbr\u003eSHAP=0.092","None=351\u003cbr\u003enum__Shell weight=0.21420338915241804\u003cbr\u003enum__Shucked weight=-0.13329057336496272\u003cbr\u003eSHAP=-0.054","None=175\u003cbr\u003enum__Shell weight=-1.1939976204325427\u003cbr\u003enum__Shucked weight=-1.3352771258874077\u003cbr\u003eSHAP=-1.152","None=807\u003cbr\u003enum__Shell weight=-0.0024429200144991813\u003cbr\u003enum__Shucked weight=-0.6714935073302366\u003cbr\u003eSHAP=-0.176","None=393\u003cbr\u003enum__Shell weight=-1.1578899022380564\u003cbr\u003enum__Shucked weight=-1.142421074549851\u003cbr\u003eSHAP=-1.238","None=2881\u003cbr\u003enum__Shell weight=-0.5729448674873806\u003cbr\u003enum__Shucked weight=-0.3440867225013618\u003cbr\u003eSHAP=-1.269","None=432\u003cbr\u003enum__Shell weight=0.5752805710972797\u003cbr\u003enum__Shucked weight=-0.09068284109271185\u003cbr\u003eSHAP=0.867","None=179\u003cbr\u003enum__Shell weight=0.7919268802641964\u003cbr\u003enum__Shucked weight=0.1021732102448445\u003cbr\u003eSHAP=1.035","None=308\u003cbr\u003enum__Shell weight=-0.3274123837648746\u003cbr\u003enum__Shucked weight=-0.5010625782412332\u003cbr\u003eSHAP=-1.142","None=1979\u003cbr\u003enum__Shell weight=2.127912453460185\u003cbr\u003enum__Shucked weight=1.4028303006609228\u003cbr\u003eSHAP=2.754","None=2648\u003cbr\u003enum__Shell weight=-0.6884895657097364\u003cbr\u003enum__Shucked weight=-0.4001495281227443\u003cbr\u003eSHAP=-1.789","None=166\u003cbr\u003enum__Shell weight=4.402698699712814\u003cbr\u003enum__Shucked weight=1.8064825011348782\u003cbr\u003eSHAP=5.308","None=1419\u003cbr\u003enum__Shell weight=1.3696503713759753\u003cbr\u003enum__Shucked weight=2.6810622688284473\u003cbr\u003eSHAP=0.903","None=1377\u003cbr\u003enum__Shell weight=0.8280345984586827\u003cbr\u003enum__Shucked weight=0.9610553923644273\u003cbr\u003eSHAP=0.723","None=1688\u003cbr\u003enum__Shell weight=0.6655498665834951\u003cbr\u003enum__Shucked weight=0.5708582652396037\u003cbr\u003eSHAP=0.510","None=1653\u003cbr\u003enum__Shell weight=0.09504791911061357\u003cbr\u003enum__Shucked weight=0.4520051173222725\u003cbr\u003eSHAP=-0.461","None=2283\u003cbr\u003enum__Shell weight=-0.832920438487681\u003cbr\u003enum__Shucked weight=-0.6333707995076964\u003cbr\u003eSHAP=-1.526","None=4035\u003cbr\u003enum__Shell weight=-0.42129245107053875\u003cbr\u003enum__Shucked weight=-0.5391852860637735\u003cbr\u003eSHAP=-1.057","None=4059\u003cbr\u003enum__Shell weight=-0.7137649684458768\u003cbr\u003enum__Shucked weight=-0.2700838190811366\u003cbr\u003eSHAP=-1.853","None=1641\u003cbr\u003enum__Shell weight=-0.009664463653396422\u003cbr\u003enum__Shucked weight=0.1716910892153591\u003cbr\u003eSHAP=-0.718","None=3728\u003cbr\u003enum__Shell weight=0.10588023456895942\u003cbr\u003enum__Shucked weight=0.0999306980199892\u003cbr\u003eSHAP=-0.156","None=4110\u003cbr\u003enum__Shell weight=1.0049624176116652\u003cbr\u003enum__Shucked weight=0.9274177089915974\u003cbr\u003eSHAP=1.168","None=2792\u003cbr\u003enum__Shell weight=0.7666514775280562\u003cbr\u003enum__Shucked weight=0.6964389498315008\u003cbr\u003eSHAP=0.612","None=1829\u003cbr\u003enum__Shell weight=-1.266213056821515\u003cbr\u003enum__Shucked weight=-1.259031710242327\u003cbr\u003eSHAP=-1.240","None=690\u003cbr\u003enum__Shell weight=-0.3635201019593608\u003cbr\u003enum__Shucked weight=-0.48760750489210136\u003cbr\u003eSHAP=-1.003","None=1578\u003cbr\u003enum__Shell weight=-0.6523818475152502\u003cbr\u003enum__Shucked weight=-0.6939186295787897\u003cbr\u003eSHAP=-1.189","None=990\u003cbr\u003enum__Shell weight=0.06255097273557599\u003cbr\u003enum__Shucked weight=0.7883819510505686\u003cbr\u003eSHAP=-0.420","None=3632\u003cbr\u003enum__Shell weight=-1.417865473238357\u003cbr\u003enum__Shucked weight=-1.3689148092602372\u003cbr\u003eSHAP=-1.142","None=238\u003cbr\u003enum__Shell weight=-1.7139487624331435\u003cbr\u003enum__Shucked weight=-1.6133486417694656\u003cbr\u003eSHAP=-0.965","None=3186\u003cbr\u003enum__Shell weight=-0.7968127202931948\u003cbr\u003enum__Shucked weight=-0.5616104083123266\u003cbr\u003eSHAP=-1.567","None=907\u003cbr\u003enum__Shell weight=-1.4142547014189084\u003cbr\u003enum__Shucked weight=-1.2769718080411696\u003cbr\u003eSHAP=-1.190","None=1422\u003cbr\u003enum__Shell weight=2.1387447689185306\u003cbr\u003enum__Shucked weight=2.6429395610059077\u003cbr\u003eSHAP=1.682","None=3148\u003cbr\u003enum__Shell weight=3.214754771114219\u003cbr\u003enum__Shucked weight=1.4050728128857781\u003cbr\u003eSHAP=4.423","None=3237\u003cbr\u003enum__Shell weight=0.5391728529027935\u003cbr\u003enum__Shucked weight=0.2950292615824009\u003cbr\u003eSHAP=0.314","None=1117\u003cbr\u003enum__Shell weight=-0.3635201019593608\u003cbr\u003enum__Shucked weight=-0.3732393814244806\u003cbr\u003eSHAP=-0.990","None=3210\u003cbr\u003enum__Shell weight=0.17809567095793183\u003cbr\u003enum__Shucked weight=0.0730205513217255\u003cbr\u003eSHAP=-0.183","None=1421\u003cbr\u003enum__Shell weight=1.9473738624877541\u003cbr\u003enum__Shucked weight=2.470266119692049\u003cbr\u003eSHAP=1.661","None=3957\u003cbr\u003enum__Shell weight=0.16365258368013735\u003cbr\u003enum__Shucked weight=0.5887983630384461\u003cbr\u003eSHAP=-0.164","None=1338\u003cbr\u003enum__Shell weight=-0.26241849101479964\u003cbr\u003enum__Shucked weight=0.1918736992390569\u003cbr\u003eSHAP=-0.987","None=734\u003cbr\u003enum__Shell weight=0.35863426193036246\u003cbr\u003enum__Shucked weight=-0.35754179585049367\u003cbr\u003eSHAP=0.588","None=149\u003cbr\u003enum__Shell weight=-1.6633979569608628\u003cbr\u003enum__Shucked weight=-1.5662558850475041\u003cbr\u003eSHAP=-1.140","None=3407\u003cbr\u003enum__Shell weight=-1.352871580488282\u003cbr\u003enum__Shucked weight=-1.2612742224671822\u003cbr\u003eSHAP=-1.226","None=270\u003cbr\u003enum__Shell weight=2.2362356080436436\u003cbr\u003enum__Shucked weight=0.40939738505002166\u003cbr\u003eSHAP=3.301","None=1862\u003cbr\u003enum__Shell weight=-0.4068493637927442\u003cbr\u003enum__Shucked weight=-0.6535534095313942\u003cbr\u003eSHAP=-0.929","None=465\u003cbr\u003enum__Shell weight=-1.6778410442386573\u003cbr\u003enum__Shucked weight=-1.5886810072960573\u003cbr\u003eSHAP=-1.058","None=2005\u003cbr\u003enum__Shell weight=-1.172332989515851\u003cbr\u003enum__Shucked weight=-0.9159273398394651\u003cbr\u003eSHAP=-1.476","None=3658\u003cbr\u003enum__Shell weight=0.138377180943997\u003cbr\u003enum__Shucked weight=0.014715233475487446\u003cbr\u003eSHAP=-0.230","None=505\u003cbr\u003enum__Shell weight=0.5391728529027935\u003cbr\u003enum__Shucked weight=0.5574031918904718\u003cbr\u003eSHAP=0.283","None=2344\u003cbr\u003enum__Shell weight=1.1530040622090585\u003cbr\u003enum__Shucked weight=0.49237033736966784\u003cbr\u003eSHAP=1.563","None=1912\u003cbr\u003enum__Shell weight=0.0120001672632953\u003cbr\u003enum__Shucked weight=-0.0435900843707506\u003cbr\u003eSHAP=-0.540","None=3315\u003cbr\u003enum__Shell weight=-1.2626022850020664\u003cbr\u003enum__Shucked weight=-1.2904268813903013\u003cbr\u003eSHAP=-1.153","None=865\u003cbr\u003enum__Shell weight=1.1421717467507126\u003cbr\u003enum__Shucked weight=1.106818686980022\u003cbr\u003eSHAP=1.025","None=1736\u003cbr\u003enum__Shell weight=1.3515965122787321\u003cbr\u003enum__Shucked weight=0.7233490965297644\u003cbr\u003eSHAP=1.721","None=1926\u003cbr\u003enum__Shell weight=0.32252654373587625\u003cbr\u003enum__Shucked weight=0.3645471405529155\u003cbr\u003eSHAP=-0.070","None=3409\u003cbr\u003enum__Shell weight=-1.0640098349323925\u003cbr\u003enum__Shucked weight=-1.0370229999816516\u003cbr\u003eSHAP=-1.381","None=2111\u003cbr\u003enum__Shell weight=-0.832920438487681\u003cbr\u003enum__Shucked weight=-0.6535534095313942\u003cbr\u003eSHAP=-1.188","None=1730\u003cbr\u003enum__Shell weight=0.9110823503060009\u003cbr\u003enum__Shucked weight=1.1314863214534308\u003cbr\u003eSHAP=0.808","None=1057\u003cbr\u003enum__Shell weight=-1.6272902387663768\u003cbr\u003enum__Shucked weight=-1.5034655427515555\u003cbr\u003eSHAP=-1.160","None=1432\u003cbr\u003enum__Shell weight=-1.352871580488282\u003cbr\u003enum__Shucked weight=-1.2724867835914588\u003cbr\u003eSHAP=-1.207","None=1467\u003cbr\u003enum__Shell weight=-0.5079509747373054\u003cbr\u003enum__Shucked weight=-0.5033050904660885\u003cbr\u003eSHAP=-1.187","None=96\u003cbr\u003enum__Shell weight=0.06977251637447322\u003cbr\u003enum__Shucked weight=-0.41808962592158677\u003cbr\u003eSHAP=-0.186","None=1721\u003cbr\u003enum__Shell weight=0.9002500348476551\u003cbr\u003enum__Shucked weight=1.0036631246366778\u003cbr\u003eSHAP=0.768","None=196\u003cbr\u003enum__Shell weight=-0.21908922918141618\u003cbr\u003enum__Shucked weight=-0.34632923472621713\u003cbr\u003eSHAP=-0.519","None=2325\u003cbr\u003enum__Shell weight=-1.0134590294601118\u003cbr\u003enum__Shucked weight=-1.0863582689284685\u003cbr\u003eSHAP=-1.292","None=1769\u003cbr\u003enum__Shell weight=-0.8906927875988588\u003cbr\u003enum__Shucked weight=-0.7320413374013298\u003cbr\u003eSHAP=-1.717","None=3361\u003cbr\u003enum__Shell weight=-1.0856744658490842\u003cbr\u003enum__Shucked weight=-1.0818732444787578\u003cbr\u003eSHAP=-1.369","None=2615\u003cbr\u003enum__Shell weight=0.9905193303338706\u003cbr\u003enum__Shucked weight=1.3961027639863568\u003cbr\u003eSHAP=0.760","None=314\u003cbr\u003enum__Shell weight=1.5862966805428924\u003cbr\u003enum__Shucked weight=0.31969689605580925\u003cbr\u003eSHAP=2.451","None=2266\u003cbr\u003enum__Shell weight=0.8641423166531689\u003cbr\u003enum__Shucked weight=0.9476003190152954\u003cbr\u003eSHAP=0.632","None=150\u003cbr\u003enum__Shell weight=0.6113882892917658\u003cbr\u003enum__Shucked weight=0.3555770916534942\u003cbr\u003eSHAP=0.493","None=1114\u003cbr\u003enum__Shell weight=-0.41046013561219286\u003cbr\u003enum__Shucked weight=-0.4472422848447058\u003cbr\u003eSHAP=-0.906","None=3277\u003cbr\u003enum__Shell weight=-0.18298151098693\u003cbr\u003enum__Shucked weight=-0.6692509951053813\u003cbr\u003eSHAP=-0.462","None=3282\u003cbr\u003enum__Shell weight=0.46695741651382106\u003cbr\u003enum__Shucked weight=0.2322389192864522\u003cbr\u003eSHAP=0.328","None=4139\u003cbr\u003enum__Shell weight=0.7702622493475048\u003cbr\u003enum__Shucked weight=0.7098940231806327\u003cbr\u003eSHAP=0.472","None=1094\u003cbr\u003enum__Shell weight=-0.7101541966264281\u003cbr\u003enum__Shucked weight=-0.6782210440048025\u003cbr\u003eSHAP=-1.341","None=1235\u003cbr\u003enum__Shell weight=-1.2337161104464776\u003cbr\u003enum__Shucked weight=-1.0953283178278896\u003cbr\u003eSHAP=-1.304","None=70\u003cbr\u003enum__Shell weight=0.25031110734690426\u003cbr\u003enum__Shucked weight=-0.44051474817013986\u003cbr\u003eSHAP=0.366","None=3811\u003cbr\u003enum__Shell weight=-0.0024429200144991813\u003cbr\u003enum__Shucked weight=0.2703616271089925\u003cbr\u003eSHAP=-0.521","None=534\u003cbr\u003enum__Shell weight=-0.6884895657097364\u003cbr\u003enum__Shucked weight=-0.6849485806793685\u003cbr\u003eSHAP=-1.303","None=33\u003cbr\u003enum__Shell weight=1.5501889623484064\u003cbr\u003enum__Shucked weight=2.0307337236204086\u003cbr\u003eSHAP=1.286","None=3393\u003cbr\u003enum__Shell weight=0.5752805710972797\u003cbr\u003enum__Shucked weight=0.025927794599763992\u003cbr\u003eSHAP=0.681","None=800\u003cbr\u003enum__Shell weight=-0.399627820153847\u003cbr\u003enum__Shucked weight=-0.8822896564666355\u003cbr\u003eSHAP=-0.945","None=596\u003cbr\u003enum__Shell weight=-0.11076607459795759\u003cbr\u003enum__Shucked weight=-0.4741524315429695\u003cbr\u003eSHAP=-0.431","None=1509\u003cbr\u003enum__Shell weight=0.6836037256807382\u003cbr\u003enum__Shucked weight=0.8422022444470961\u003cbr\u003eSHAP=0.391","None=4148\u003cbr\u003enum__Shell weight=0.8280345984586827\u003cbr\u003enum__Shucked weight=1.965700869099605\u003cbr\u003eSHAP=0.361","None=1962\u003cbr\u003enum__Shell weight=1.1096748003756751\u003cbr\u003enum__Shucked weight=1.0014206124118228\u003cbr\u003eSHAP=1.032","None=2760\u003cbr\u003enum__Shell weight=-0.11076607459795759\u003cbr\u003enum__Shucked weight=-0.26784130685628127\u003cbr\u003eSHAP=-0.696","None=2509\u003cbr\u003enum__Shell weight=-1.0640098349323925\u003cbr\u003enum__Shucked weight=-0.8396819241943847\u003cbr\u003eSHAP=-1.423","None=2328\u003cbr\u003enum__Shell weight=-0.0024429200144991813\u003cbr\u003enum__Shucked weight=-0.12432052446554148\u003cbr\u003eSHAP=-0.352","None=2519\u003cbr\u003enum__Shell weight=-0.49350788745951113\u003cbr\u003enum__Shucked weight=-0.427059674821008\u003cbr\u003eSHAP=-1.034","None=1222\u003cbr\u003enum__Shell weight=-1.3889792986827683\u003cbr\u003enum__Shucked weight=-1.193998855721523\u003cbr\u003eSHAP=-1.195"],"x":{"dtype":"f8","bdata":"80t1LH6Q4z+QQWsugzyhP+8ep+sU4OU\u002fLKoDpB0j8D9iE7sq8GvHv5R7iJCAk9m\u002fS9cOfhJ\u002f179C+g5nIkHgv9p56yOEx\u002fS\u002fVtGjsh1p1D86Do1DBGvLP0ontD+dGvO\u002f4WQ1siwDZL+LsuePt4byv4ueiHmQVeK\u002fdmLczLJo4j9l23EKd1fpP5zVJBJT9NS\u002fpObi9vYFAUC3iQtFGwjmvw+iRQxdnBFAoDkAghbq9T\u002fjxApqQn\u002fqPzCq2jsvTOU\u002fRQgieA9VuD+tL2\u002fDSKfqv8WT2Zx09tq\u002fKS2QoSnX5r\u002fqBZla9sqDv6Y4xJD3Grs\u002fgJ7VeFMU8D\u002f0N+2taIjoP8gQTZ9oQvS\u002fmKhW0elD1785oHLlT+DkvyF3Oy5XA7A\u002fHfvatJOv9r9suJqJVWz7vy9G1mN9f+m\u002fcO+sicmg9r8m+Kc3JhwBQKjDdFnRtwlA+HhDbedA4T+YqFbR6UPXv0JoKcXWy8Y\u002fjYXHfnEo\u002fz+s8mdfkfLEPw6NMe12y9C\u002fBdONHt3z1j\u002f6FBYtR536v\u002fkonqtcpfW\u002fwpWVfs\u002fjAUD52Pjp0Qnav61Dztlv2Pq\u002fPuGfPODB8r\u002flZFXtV7bBP\u002fh4Q23nQOE\u002fKH01Y7Ry8j8rAIovi5OIPxsFH3SeM\u002fS\u002fIlqr4VVG8j9A\u002fxmqI6D1PwkAXF9GpNQ\u002fAoM6LS8G8b+tL2\u002fDSKfqv+vdUCyWJ+0\u002fPKBJfWEJ+r\u002f5KJ6rXKX1v0L6DmciQeC\u002ft+z8k5zcsT\u002fflzwp2c7sP1m5HqkdC8y\u002fkN+10CA38L9CpTApjoDsvw7JTjDsXvG\u002fmt86mFWy7z8Z9sqgeGH5P2Guo8kNp+s\u002f80t1LH6Q4z+sB7GW+kTav2ITuyrwa8e\u002f+EsjXKHi3T9NT0kE\u002faXoP88VNEuVuea\u002ftqeuGk29878ZWvjgGAXQP+FkNbIsA2S\u002ft4kLRRsI5r9bgf7wks34P3Zi3MyyaOI\u002flHuIkICT2b\u002fmjudbKlu8v+8ep+sU4OU\u002f48QKakJ\u002f6j8Q8QxdOsHxP+aO51sqW7y\u002fAoM6LS8G8b\u002fhZDWyLANkv7w5PRuild+\u002fuJ1qW0I59r8="},"y":{"dtype":"f8","bdata":"IVIwbwID3z+9X0xLHH\u002fjv+AU3xjJ9OY\u002fLcCc12GI7D+\u002f9Wfm3trhvx6sz3f9HvC\u002fnB38SxR1778b0uc8eSP3v8eJmXjbcfW\u002fzUh8ewqLtz9AHL3J2K2rv1aT54dvcPK\u002fRDqCoheAxr9bip+w3czzvzzft6sKTvS\u002fmdWkyOi96z9niRIg2I3wPy5FnWk9RfK\u002fmA\u002fmo6oIBkAfs2LAoaD8v82pubH7OhVAlY7xh\u002fTi7D+qK7Q0tyHnP+vxPgnyVOA\u002fSxOYr4h73b+tHPDrZWz4vxs1KZe\u002f6PC\u002fcFBdEz6k\u002fb8VwwJ9C\u002ffmv3\u002fSpijn6MO\u002fGpdJIamv8j\u002fmTLf4NpjjP3QmJQHa1fO\u002fVqUmPjgO8L8BBiUKYQTzv145zXnh3dq\u002fi1RWvNJE8r9FKTLh0t\u002fuv3jyCuLcEvm\u002fw8ysIGAL879lYfGAuun6P7u8By3esBFAjNIWl4YZ1D\u002fq6FGvJ6\u002fvv8UV6Jt4XMe\u002fPjssQmKV+j9vgmTPLwvFv0KJoj83lu+\u002fb63WhPLP4j91x+8sXj7yv9mTw3pInfO\u002fFXf9SjxpCkDyefmboLztv+O5BuT\u002f7PC\u002f0YKM2Q6c978To8zj5njNv0nYxdgTI9I\u002fd+oolu4D+T\u002f9qXB9ZErhvyfoehIpc\u002fK\u002fOP8OLGln8D9lFAm+\u002fYf7P8KOFEi4A7K\u002fUePoIjQa9r8SoDqStQPzv4HYPGK02uk\u002fb8u5S7uP8r+LBD5j6k3zv12DvU7k\u002ffK\u002fPpCPFf7Gx7+mXqtbepPoP3f+hqi6muC\u002fdFSufqCr9L9AzXxsHnr7v9w\u002fRxfI6PW\u002fhXKerD1Q6D\u002f8ZO+6R5wDQBLTopJiN+Q\u002fZ8YR56mT3z8ZaY8mb\u002f7sv+E6g5r8kd2\u002f5hgD6kH71D+GDVlI2jbePwKxd5HYdPW\u002fn0mX\u002foLb9L849EhMm3HXP3IeW3\u002fDquC\u002fceZgEWzZ9L8VAbEBzZP0P7PUugkey+U\u002fIdsrPUg\u002f7r8GVxmC6pbbv21jxMO1BNk\u002fTRMA6TMT1z+uUUu08YTwP8LI8QCQSea\u002fhSH8rsDC9r8sz+0zy47Wv2UBU6m6jPC\u002f+C64Vowg878="},"type":"scattergl"}],                        {"hovermode":"closest","paper_bgcolor":"#fff","plot_bgcolor":"#fff","showlegend":false,"title":{"text":"Dependence plot for num__Shell weight"},"xaxis":{"title":{"text":"num__Shell weight"}},"yaxis":{"title":{"text":"SHAP value"}},"template":{"data":{"scatter":[{"type":"scatter"}]}},"margin":{"t":40,"b":40,"l":40,"r":40}},                        {"responsive": true}                    )                };            </script>        </div>
+</div>
+        
+</div> 
+    
+    </div>
+  </div>
+</div>
+
+</div>
+        
+</div> 
+    
+</div>
+        
+</div> 
+    
+    </div>
+</div>
+    
+</div>
+
+</div>
+<script type="text/javascript">
+var triggerTabList = [].slice.call(document.querySelectorAll('#myTab button'))
+triggerTabList.forEach(function (triggerEl) {
+  var tabTrigger = new bootstrap.Tab(triggerEl)
+
+  triggerEl.addEventListener('click', function (event) {
+    event.preventDefault()
+    tabTrigger.show()
+    window.dispatchEvent(new Event('resize'));
+  })
+})
+</script>
+
+</div>
+
+</body>
+
+<script type="text/javascript">
+window.dispatchEvent(new Event('resize'));
+</script>
+        
+</html>
+    
